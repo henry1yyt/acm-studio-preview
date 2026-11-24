@@ -1,0 +1,58 @@
+/* Presenter controls: larger targets, quiet chrome, clear keyboard feedback. */
+:root { --action-blue: #2563eb; }
+.button.primary { background: var(--action-blue); }
+.button.primary:hover { background: #1d4ed8; }
+.page-buttons button, dialog .close-dialog { width: 44px; height: 44px; flex: 0 0 auto; }
+.top-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.header-join, #arena .presenter-launch { min-height: 44px; }
+.chapter-nav { gap: 6px; }
+.chapter-nav a { width: 32px; height: 32px; }
+.chapter-nav span { font-size: 11px; }
+.control-hint { font-size: 11px; color: #9db5ce; }
+.page-count { font-size: 12px; }
+#chapter-label { font-size: 11px; }
+.presentation-tools { display: flex; align-items: center; gap: 22px; }
+.dataflow-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #3b5570;
+  background: transparent;
+  color: #c6d8ea;
+  font-size: 13px;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: border-color 160ms, color 160ms, background-color 160ms;
+}
+.dataflow-toggle:hover:not(:disabled), .dataflow-toggle[aria-pressed="true"] { border-color: var(--cyan); color: var(--cyan); }
+.dataflow-toggle[aria-pressed="true"] { background: #22d3ee0a; }
+.dataflow-toggle:disabled { opacity: .5; }
+.dataflow-toggle svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.flow-play-icon { display: none; }
+.dataflow-toggle[aria-pressed="true"] .flow-pause-icon { display: none; }
+.dataflow-toggle[aria-pressed="true"] .flow-play-icon { display: block; }
+.dataflow-toggle kbd { font: 10px 'JetBrains Mono', monospace; color: #9db5cc; border-left: 1px solid #3b5570; padding-left: 8px; }
+
+/* Use the space freed by removed source labels; balance Chinese headings. */
+.sphere-title { padding-right: 0; text-wrap: balance; }
+.section-heading h2, .hero-intro h2, .join-identity-copy h3 { text-wrap: balance; }
+.credit-recognition h3 { font-size: 18px; color: #adcce5; }
+.alumni-career p { font-size: 14px; line-height: 1.6; color: #abc2dc; }
+.reward-amounts strong, .credit-levels strong, #group-number, .page-count { font-variant-numeric: tabular-nums; }
+#acm-v2 .av-prompt-hint, #acm-v2 .av-intro-foot { color: #94b1cd; font-size: 11px; }
+#acm-v2 .av-timeline { font-size: 11px; }
+
+@media (min-width:901px) and (max-width:1100px) { .alumni-career p { font-size: 13px; } }
+@media (max-width:900px) { .presentation-tools { gap: 0; } }
+@media (max-width:600px) {
+  .brand small { font-size: 11px; }
+  .page-count #chapter-label { display: none; }
+  .chapter-nav { right: 0; gap: 4px; }
+  .dataflow-toggle { font-size: 11px; padding: 7px 9px; gap: 6px; }
+  .dataflow-toggle kbd { display: none; }
+  .dataflow-toggle svg { width: 14px; height: 14px; }
+  .alumni-career p { font-size: 13px; }
+}

@@ -1,0 +1,74 @@
+/* One authored impact, followed by a quiet, readable presentation state. */
+#freedom .freedom-chapter { justify-content: center; gap: 18px; }
+.freedom-condition { display: flex; align-items: center; gap: 12px; color: #c9dfec; font-size: clamp(20px, 1.65vw, 30px); line-height: 1.5; }
+.freedom-condition::before { content: ''; width: 8px; height: 8px; background: var(--cyan); flex: 0 0 auto; }
+.freedom-scene { --impact-font: clamp(80px, 13.2vw, 248px); --impact-top: calc(50% + var(--impact-font) * .51); position: relative; height: clamp(280px, 43svh, 500px); flex: 0 0 auto; isolation: isolate; overflow: clip; }
+.freedom-camera { position: relative; width: 100%; height: 100%; display: grid; place-items: center; perspective: 1000px; }
+.freedom-title { position: relative; z-index: 3; display: flex; justify-content: center; margin: 0; color: #edf8ff; font-size: var(--impact-font); font-weight: 900; line-height: 1.06; letter-spacing: -.035em; white-space: nowrap; transform-origin: 50% 95%; text-shadow: 0 3px 0 #274b62, 0 12px 28px #02070ca6; }
+.freedom-title > span:last-child { color: #58e4f3; text-shadow: 0 3px 0 #19687c, 0 12px 28px #02070ca6; }
+.freedom-line { display: flex; }
+.freedom-char { display: inline-block; transform-origin: 50% 95%; }
+.freedom-scene[data-state='waiting'] .freedom-title, .freedom-scene[data-state='inactive'] .freedom-title { opacity: 0; }
+.freedom-floor { position: absolute; z-index: 1; inset: var(--impact-top) 0 auto; height: 130px; pointer-events: none; }
+.freedom-impact-line { position: absolute; inset: 0 0 auto; height: 1px; background: linear-gradient(90deg, transparent, #76ccdf 24%, #e4fcff 50%, #76ccdf 76%, transparent); }
+.freedom-fractures { position: absolute; top: 0; left: 0; width: 100%; height: 125px; opacity: .65; }
+.freedom-fractures path { fill: none; stroke: #427f98; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.freedom-fractures .fracture-core { stroke: #84deeb; stroke-width: 1.4; }
+.freedom-impact-light { position: absolute; z-index: 0; top: calc(var(--impact-top) - 80px); left: 0; width: 100%; height: 180px; background: radial-gradient(ellipse at center, #3dbeef35, #259dce0e 35%, transparent 70%); opacity: 0; pointer-events: none; }
+.freedom-shockwave { position: absolute; z-index: 2; top: calc(var(--impact-top) - 60px); left: -5%; width: 110%; height: 120px; border: 1px solid #c7f8ff; border-radius: 50%; opacity: 0; pointer-events: none; }
+.freedom-shockwave.wave-second { border-color: #3cb5da; }
+.freedom-fragments { position: absolute; z-index: 4; inset: 0; pointer-events: none; overflow: clip; }
+.freedom-fragment, .freedom-dust { position: absolute; top: var(--impact-top); left: 50%; opacity: 0; pointer-events: none; }
+.freedom-fragment { background: linear-gradient(145deg, #cff8ff, #53b9ce 48%, #183a56); }
+.freedom-dust { width: 3px; height: 3px; background: #d7faff; }
+.freedom-scene[data-state='falling'] .freedom-fractures { opacity: 0; }
+.freedom-outro { display: flex; justify-content: space-between; align-items: center; gap: 28px; }
+.freedom-promise { color: #d9e8f2; font-size: clamp(20px, 1.65vw, 28px); line-height: 1.6; }
+.freedom-signoff { display: block; margin-top: 10px; color: #92b1c5; font: 11px 'JetBrains Mono', monospace; letter-spacing: .06em; }
+.freedom-actions { display: flex; align-items: center; gap: 24px; flex: 0 0 auto; }
+.freedom-replay { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 10px 14px; font-size: 16px; line-height: 1.5; transition: transform 140ms var(--ease), color 140ms, border-color 140ms; }
+.freedom-replay { border: 1px solid #39566d; background: transparent; color: #b8d6e6; }
+.freedom-actions svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.freedom-replay:hover:not(:disabled) { border-color: var(--cyan); color: #e0faff; }
+.freedom-replay:disabled { opacity: .5; }
+.freedom-continue:hover { color: #d7faff; }
+.freedom-replay:active:not(:disabled) { transform: scale(.97); }
+
+@media (max-width: 1100px) {
+  .freedom-outro { align-items: flex-start; }
+  .freedom-actions { gap: 14px; }
+  .freedom-replay { font-size: 14px; }
+}
+@media (max-width: 600px) {
+  #freedom .freedom-chapter { gap: 18px; padding-top: 28px; padding-bottom: 28px; }
+  .freedom-condition { font-size: 18px; gap: 10px; }
+  .freedom-scene { --impact-font: clamp(76px, 25.6vw, 134px); --impact-top: calc(50% + var(--impact-font) * 1.025); height: clamp(300px, 43svh, 420px); margin-inline: -8px; }
+  .freedom-title { flex-direction: column; align-items: center; line-height: 1.06; letter-spacing: -.035em; }
+  .freedom-title > span:first-child { align-self: flex-start; }
+  .freedom-title > span:last-child { margin-left: .35em; }
+  .freedom-floor, .freedom-fractures { height: 85px; }
+  .freedom-shockwave { height: 72px; top: calc(var(--impact-top) - 36px); }
+  .freedom-outro { flex-direction: column; gap: 20px; }
+  .freedom-promise { font-size: 20px; }
+  .freedom-signoff { font-size: 10px; margin-top: 7px; }
+  .freedom-actions { width: 100%; justify-content: space-between; gap: 10px; }
+  .freedom-replay { font-size: 15px; min-height: 48px; }
+}
+@media (max-width: 360px) {
+  .freedom-condition { font-size: 17px; }
+  .freedom-promise { font-size: 18px; }
+  .freedom-replay { font-size: 13px; }
+}
+@media (max-height: 660px) {
+  #freedom .freedom-chapter { justify-content: flex-start; padding-block: 20px 28px; gap: 16px; }
+}
+@media (min-width: 601px) and (max-height: 500px) {
+  .freedom-scene { --impact-font: clamp(68px, 12.8vw, 110px); height: 220px; }
+  .freedom-condition { font-size: 18px; }
+  .freedom-outro { flex-wrap: wrap; gap: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .freedom-title { transform: none; }
+  .freedom-fractures { opacity: .65; }
+  .freedom-fragments, .freedom-shockwave, .freedom-impact-light { display: none; }
+}

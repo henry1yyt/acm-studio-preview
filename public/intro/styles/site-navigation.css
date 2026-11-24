@@ -1,0 +1,43 @@
+.site-actions,
+.av-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.workbench-link {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #6a97b8;
+  border-radius: 6px;
+  background: #0b1626;
+  color: #e5f4ff;
+  font-size: 13px;
+  line-height: 1.4;
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+.workbench-link svg { flex: none; }
+.workbench-link:hover { background: #14283c; border-color: #a8dcff; }
+.workbench-link:focus-visible { outline: 2px solid #b7e8ff; outline-offset: 4px; }
+.workbench-short { display: none; }
+
+.benefits-evidence.rewards-evidence { grid-template-columns: minmax(0, 1fr); }
+
+@media (max-width: 600px) {
+  .site-actions,
+  .av-nav-actions { gap: 6px; }
+  .workbench-link { padding: 8px; gap: 6px; }
+  .workbench-label { display: none; }
+  .workbench-short { display: inline; }
+}
+@media (max-width: 420px) {
+  .site-header .brand small { display: none; }
+  .site-actions .header-join { padding: 8px; font-size: 12px; }
+  .site-actions .header-join span { display: none; }
+}

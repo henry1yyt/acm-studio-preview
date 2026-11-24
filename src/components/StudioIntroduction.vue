@@ -1,7 +1,28 @@
+<script setup lang="ts">
+defineProps<{ inWorkspace?: boolean }>();
+const recruitmentUrl = import.meta.env.BASE_URL + "intro/index.html";
+</script>
+
 <template>
-  <RouterLink class="studio-introduction" :to="{ path: '/about', hash: '#about' }">
-    工作室介绍
-  </RouterLink>
+  <a
+    :class="inWorkspace ? 'studio-introduction-nav' : 'studio-introduction'"
+    :href="recruitmentUrl"
+  >
+    <svg
+      v-if="inWorkspace"
+      aria-hidden="true"
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.5"
+      stroke-linejoin="round"
+    ><path d="M3 16h14M10 3v11H4l6-11zM12 7l4 7h-4" /></svg>
+    <span :data-voyage-label="inWorkspace || undefined">
+      工作室介绍
+    </span>
+  </a>
 </template>
 <style scoped>
 .studio-introduction {

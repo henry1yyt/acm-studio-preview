@@ -1,0 +1,4 @@
+/* Full-width data flow: control brightness globally instead of hiding the center. */
+.environment canvas.binary-field{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:.68;mask-image:none;transition:none;pointer-events:none}.is-transitioning .environment canvas.binary-field{opacity:.75}.chapter.leaving{pointer-events:none}.chapter.active .layer,.chapter.leaving .layer{transform-origin:50% 55%}.benefits-evidence,.alumni-layout,.hero-art,.join-console{translate:none}
+@media(max-width:600px){.environment canvas.binary-field{opacity:.5}}
+@media(prefers-reduced-motion:reduce){.environment canvas.binary-field{display:none}.chapter .layer{translate:none!important}}

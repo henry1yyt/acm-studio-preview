@@ -1,0 +1,22 @@
+/* Tangent bands bend the entire photograph AND caption around one cylinder. */
+.cylinder-card, .cylinder-card .orbit-proof { transform-style: preserve-3d; }
+.cylinder-card .orbit-proof { position: relative; }
+.uses-curved-surface:not(.has-curve-fallback) .orbit-proof { background: transparent; box-shadow: none; }
+.uses-curved-surface:not(.has-curve-fallback) .orbit-proof > img,
+.uses-curved-surface:not(.has-curve-fallback) .orbit-proof > .orbit-narrative { opacity: 0; }
+.uses-curved-surface .orbit-proof::after { content: '预览加载中…'; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #b8c9d9; font-size: 14px; white-space: nowrap; pointer-events: none; }
+.uses-curved-surface[data-surface-state="error"] .orbit-proof::after { content: '图片暂未就绪 · 点击查看'; }
+.has-curved-surface .orbit-proof::after,
+.has-curve-fallback .orbit-proof::after { content: none; }
+.has-curve-fallback .cylinder-surface { display: none; }
+.cylinder-surface { position: absolute; inset: 0; transform-style: preserve-3d; pointer-events: none; }
+.cylinder-band { position: absolute; top: 0; left: 50%; height: 100%; display: block; background-color: #102031; transform-origin: 50% 50%; backface-visibility: hidden; }
+.cylinder-band::before { content: ''; position: absolute; inset: 0 -.5px; background-image: var(--surface-image, none); background-repeat: no-repeat; background-size: inherit; background-position: inherit; opacity: 0; transition: opacity 160ms ease-out; }
+.has-curved-surface .cylinder-band::before { opacity: 1; }
+.cylinder-band::after { content: ''; position: absolute; inset: 0; background: #061629; opacity: var(--edge-shade, 0); }
+.uses-curved-surface .orbit-proof:hover { outline: none; }
+.uses-curved-surface .orbit-proof:focus-visible { outline: 2px solid #b9f4ff; outline-offset: 8px; }
+@media(prefers-reduced-motion: reduce) {
+  .cylinder-band::before { transition: none; }
+  .honor-orbit-card.has-curved-surface.is-front { transform: perspective(1200px)!important; }
+}

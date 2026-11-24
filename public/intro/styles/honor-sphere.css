@@ -1,0 +1,218 @@
+/* 成果章铺满视口：文字悬浮，球体不再被上下内容行裁切。 */
+#arena {
+  top: calc(-1 * var(--header));
+  bottom: calc(-1 * var(--footer));
+}
+#arena .achievement-chapter {
+  position: relative;
+  display: block;
+  height: 100%;
+  padding: 0;
+  overflow: clip;
+}
+#arena .arena-heading {
+  position: absolute;
+  top: calc(var(--header) + 20px);
+  left: var(--pad);
+  right: calc(var(--pad) + 20px);
+  z-index: 170;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  pointer-events: none;
+  background: transparent;
+}
+#arena .arena-heading h2 {
+  font-size: clamp(28px, 2.3vw, 43px);
+  letter-spacing: -.03em;
+  margin-top: 5px;
+}
+#arena .arena-slogan {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #7f94ab;
+  margin-top: 5px;
+}
+.arena-title-phrase { display: inline-block; white-space: nowrap; }
+#arena .presenter-launch {
+  pointer-events: auto;
+  background: transparent;
+  border-color: #35506a;
+  padding: 8px 15px;
+  margin: 0;
+  font-size: 14px;
+}
+/* 只在成果章取消网站栏的底色与分割线，导航仍可使用。 */
+.arena-exhibit .site-header,
+.arena-exhibit .page-controls {
+  background: transparent;
+  border-color: transparent;
+}
+.arena-exhibit .page-progress { display: none; }
+#award-stage {
+  position: absolute;
+  inset: 0;
+  min-width: 0;
+}
+.honor-universe {
+  height: 100%;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  perspective: 1200px;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.honor-universe:active { cursor: grabbing; }
+.honor-orb {
+  position: absolute;
+  width: min(74vw, 96dvh);
+  aspect-ratio: 1;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 65;
+  pointer-events: none;
+}
+.orb-material {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+.has-webgl .orb-material { display: block; }
+.orb-fallback {
+  position: absolute;
+  inset: 12%;
+  border-radius: 45% 55% 52% 48%;
+  background: radial-gradient(ellipse at 28% 20%, #e2fcff, #489baf 16%, #2e5a92 42%, #39456b 63%, #77bfcf 80%, #061323);
+  box-shadow: inset -20px -10px 45px #0006;
+}
+.has-webgl .orb-fallback { display: none; }
+.honor-orbit-cards {
+  position: absolute;
+  inset: 0;
+  transform-style: flat;
+  z-index: auto;
+}
+.honor-orbit-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  --frame-w: clamp(420px, 40vw, 650px);
+  --frame-h: clamp(330px, 32vh, 465px);
+  width: var(--frame-w);
+  height: var(--frame-h);
+  margin-left: calc(var(--frame-w) * -.5);
+  margin-top: calc(var(--frame-h) * -.5);
+  transform-origin: 50% 50%;
+  backface-visibility: visible;
+  pointer-events: none;
+}
+.honor-orbit-card.is-front { pointer-events: auto; }
+.orbit-proof {
+  height: 100%;
+  width: 100%;
+  padding: 10px 10px 0;
+  border: 0;
+  background: #edf3f5;
+  color: #0a1724;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  box-shadow: 0 22px 65px #0006;
+  cursor: pointer;
+}
+.orbit-proof img {
+  display: block;
+  width: 100%;
+  height: calc(100% - 104px);
+  min-height: 0;
+  object-fit: contain;
+  background: #e0e7eb;
+  pointer-events: none;
+}
+.orbit-proof img.cabinet-crop { object-fit: cover; object-position: center 34%; }
+.orbit-narrative {
+  height: 104px;
+  flex: none;
+  position: relative;
+  padding: 11px 4px 9px;
+  pointer-events: none;
+}
+.sphere-title {
+  font: 600 clamp(21px, 1.65vw, 31px)/1.15 'Space Grotesk', 'Microsoft YaHei', sans-serif;
+  letter-spacing: -.025em;
+  margin: 0;
+  padding-right: 58px;
+  color: #071521;
+}
+.sphere-description {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #31495b;
+  margin: 5px 0 0;
+  max-width: 100%;
+}
+.sphere-source {
+  font: 9px 'JetBrains Mono', monospace;
+  position: absolute;
+  right: 4px;
+  top: 12px;
+  color: #597182;
+}
+.orbit-proof:hover { outline: 1px solid #93cedc; outline-offset: 5px; }
+.cylinder-index {
+  position: absolute;
+  left: var(--pad);
+  top: 44%;
+  font: 400 clamp(75px, 10vw, 185px)/1 'Space Grotesk', sans-serif;
+  letter-spacing: -.04em;
+  color: #b7dbe028;
+  z-index: 4;
+  pointer-events: none;
+}
+@media(min-width: 901px) and (max-height: 820px) {
+  .honor-orbit-card { --frame-w: 510px; --frame-h: 335px; }
+  .sphere-title { font-size: 24px; }
+}
+@media(min-width: 901px) and (max-width: 1100px) {
+  .honor-orbit-card { --frame-w: 440px; --frame-h: 320px; }
+  .sphere-title { font-size: 22px; }
+}
+@media(max-width: 900px) {
+  .honor-orb { width: min(92vw, 90dvh); }
+  .honor-orbit-card { --frame-w: clamp(310px, 63vw, 500px); --frame-h: 380px; }
+  .sphere-title { font-size: 25px; }
+  .sphere-description { font-size: 15px; }
+  .cylinder-index { font-size: 105px; }
+}
+@media(max-width: 600px) {
+  #arena .arena-heading { top: calc(var(--header) + 14px); right: var(--pad); gap: 10px; }
+  #arena .arena-heading h2 { font-size: 24px; line-height: 1.2; }
+  #arena .presenter-launch { font-size: 11px; padding: 6px 8px; gap: 8px; flex-shrink: 0; }
+  #arena .presenter-launch span { font-size: 18px; }
+  .honor-orb { width: min(130vw, 90dvh); top: 56%; }
+  .honor-orbit-cards { inset: 96px 0 0; }
+  .honor-orbit-card {
+    --frame-h: min(350px, 52dvh);
+    width: calc(100% - 40px);
+    left: 20px;
+    margin-left: 0;
+  }
+  .orbit-proof { padding: 7px 7px 0; }
+  .orbit-proof img { height: calc(100% - 103px); }
+  .orbit-narrative { height: 103px; padding: 10px 3px; }
+  .sphere-title { font-size: 21px; padding-right: 0; line-height: 1.25; }
+  .sphere-description { font-size: 13px; line-height: 1.6; margin-top: 5px; padding-bottom: 8px; }
+  .sphere-source { font-size: 8px; top: auto; bottom: 5px; }
+  .cylinder-index { font-size: 85px; top: 20%; }
+}
+@media(prefers-reduced-motion: reduce) {
+  .honor-orbit-card:not(.is-front) { visibility: hidden!important; }
+  .honor-orbit-card.is-front { transform: none!important; }
+  .orb-fallback { border-radius: 50%; }
+}

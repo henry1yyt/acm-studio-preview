@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import StudioBrand from "../components/StudioBrand.vue";
+import StudioIntroduction from "../components/StudioIntroduction.vue";
 import SiteFooter from "../components/SiteFooter.vue";
 import SeaReturn from "../components/SeaReturn.vue";
 import WorkspaceThemeToggle from "../components/WorkspaceThemeToggle.vue";
@@ -125,6 +126,7 @@ async function logout() {
               item.label
             }}</span>
           </RouterLink>
+          <StudioIntroduction v-if="group.label === '工作室'" in-workspace />
         </section>
       </nav>
       <div class="sidebar-bottom">

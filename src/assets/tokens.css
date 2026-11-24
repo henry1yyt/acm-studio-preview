@@ -1,0 +1,23 @@
+/* The ocean reference's ink, warm paper and serif voice, shared by the web client. */
+:root {
+  --font-display: Georgia, "Songti SC", "SimSun", serif;
+  --font-ui: "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  --sea: #102b3c;
+  --sea-hover: #1b3c4c;
+  --cream: #fff1d5;
+  --paper: #f3f1e9;
+  --surface: #fffdf7;
+  --surface-muted: #ebeae1;
+  --accent-soft: #e1e9e4;
+  --ink: #254650;
+  --muted: #566b70;
+  --line: #d8dbd1;
+  --line-strong: #b5bfb9;
+  --focus: #89602b;
+  --navy: var(--ink);
+  --teal: #357d80;
+  --white: var(--surface);
+  --radius-control: 8px;
+  --radius-panel: 14px;
+  --shadow-dialog: 0 20px 72px #102b3c2b;
+}

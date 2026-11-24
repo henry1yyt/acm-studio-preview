@@ -1,0 +1,149 @@
+/* A palette extension of the existing training UI, enabled only while visible.
+   Keep sea/cream navigation and supplied notice artwork in their original colors. */
+:root[data-workspace-theme="dark"] {
+  color-scheme: dark;
+  --paper: #14252e;
+  --surface: #1c313b;
+  --surface-muted: #243e48;
+  --accent-soft: #304c54;
+  --ink: #e0e9e6;
+  --muted: #b2c4c6;
+  --line: #3c555e;
+  --line-strong: #789197;
+  --focus: #f0c887;
+  --teal: #7fced0;
+  --shadow-dialog: 0 20px 72px #00000066;
+  --night-action: #b7d7da;
+  --night-action-text: #143640;
+  --night-success: #a2dfbb;
+  --night-success-bg: #244637;
+  --night-danger: #ffb6b9;
+  --night-danger-bg: #4c3039;
+  --night-info: #b4d1ff;
+  --night-info-bg: #293f5c;
+  --night-warning: #f0ce9a;
+  --daily-good: var(--night-success);
+  --daily-good-bg: var(--night-success-bg);
+  --daily-bad: var(--night-danger);
+  --daily-bad-bg: var(--night-danger-bg);
+  --daily-new: var(--night-info);
+  --daily-new-bg: var(--night-info-bg);
+}
+:root[data-workspace-theme="dark"] body {
+  scrollbar-color: var(--line-strong) var(--paper);
+}
+:root[data-workspace-theme="dark"] ::selection {
+  background: #416b7a;
+  color: #ffffff;
+}
+/* Separate the primary branch: :is() would otherwise borrow the selected
+   controls' specificity and suppress primary hover/destructive states. */
+:root[data-workspace-theme="dark"] .button,
+:root[data-workspace-theme="dark"]
+  :is(
+    .section-tabs a.is-active,
+    .training-panels a.selected,
+    .link-source button[aria-pressed="true"],
+    .import-modes button[aria-pressed="true"],
+    .rate-options button[aria-pressed="true"],
+    .calendar-days button[aria-pressed="true"],
+    .training-calendar-grid button[aria-pressed="true"]
+  ) {
+  background: var(--night-action);
+  color: var(--night-action-text);
+}
+:root[data-workspace-theme="dark"] .button:hover {
+  background: #cee5e6;
+}
+/* Destructive confirmation must remain distinct from ordinary primary actions. */
+:root[data-workspace-theme="dark"] .button.clear-final {
+  background: var(--night-danger-bg);
+  color: var(--night-danger);
+  border: 1px solid var(--night-danger);
+}
+:root[data-workspace-theme="dark"] .button.clear-final:hover:not(:disabled) {
+  background: #623342;
+  color: #ffe3e4;
+}
+:root[data-workspace-theme="dark"]
+  :is(
+    .error,
+    .daily-grid button.edit-empty,
+    .daily-grid button[data-progress="attempted"]
+  ) {
+  background: var(--night-danger-bg);
+  color: var(--night-danger);
+}
+:root[data-workspace-theme="dark"]
+  :is(
+    .success,
+    .accepted,
+    .reader-today,
+    .reader-published,
+    .daily-grid button.edit-complete,
+    .daily-grid button[data-progress="passed"]
+  ) {
+  background: var(--night-success-bg);
+  color: var(--night-success);
+}
+:root[data-workspace-theme="dark"]
+  :is(
+    .daily-grid button.edit-draft,
+    .daily-grid button[data-progress="not_started"]
+  ) {
+  background: var(--night-info-bg);
+  color: var(--night-info);
+}
+:root[data-workspace-theme="dark"] .daily-grid button[data-progress="unknown"] {
+  color: var(--muted);
+}
+:root[data-workspace-theme="dark"]
+  :is(.legend-empty, .batch-state-failed, .plan-overdue) {
+  color: var(--night-danger);
+}
+:root[data-workspace-theme="dark"] .legend-draft {
+  color: var(--night-info);
+}
+:root[data-workspace-theme="dark"]
+  :is(
+    .legend-complete,
+    .is-verified,
+    .state-ready,
+    .batch-state-succeeded,
+    .binding-status.ready
+  ) {
+  color: var(--night-success);
+}
+:root[data-workspace-theme="dark"]
+  :is(.is-pending, .state-pending, .binding-status) {
+  color: var(--night-warning);
+}
+:root[data-workspace-theme="dark"] .binding-steps {
+  background: var(--surface-muted);
+}
+:root[data-workspace-theme="dark"] .binding-steps span {
+  color: var(--muted);
+}
+:root[data-workspace-theme="dark"] :is(.home-locked, .home-about) h2 {
+  color: var(--ink);
+}
+:root[data-workspace-theme="dark"] :is(.home-locked, .home-about) p {
+  color: var(--muted);
+}
+:root[data-workspace-theme="dark"]
+  :is(.home-locked, .home-about)
+  a:not(.guest-login) {
+  color: var(--ink);
+}
+:root[data-workspace-theme="dark"] .home-locked {
+  border-color: var(--line);
+}
+:root[data-workspace-theme="dark"] .chart svg path {
+  stroke: var(--line-strong);
+}
+:root[data-workspace-theme="dark"] .chart svg polyline {
+  stroke: var(--teal);
+}
+:root[data-workspace-theme="dark"] .chart svg circle {
+  fill: var(--teal);
+}

@@ -1,0 +1,2020 @@
+[
+  {
+    "id": "luogu-100",
+    "version": "2026-11-01",
+    "title": "洛谷 · 顺序结构",
+    "platform": "luogu",
+    "level": "零基础",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/100",
+    "checked_at": "2026-11-01",
+    "description": "依照洛谷官方题单的题目顺序练习顺序结构。",
+    "problems": [
+      {
+        "original_id": "B2002",
+        "title": "Hello,World!",
+        "url": "https://www.luogu.com.cn/problem/B2002"
+      },
+      {
+        "original_id": "B2025",
+        "title": "输出字符菱形",
+        "url": "https://www.luogu.com.cn/problem/B2025"
+      },
+      {
+        "original_id": "P1000",
+        "title": "超级玛丽游戏",
+        "url": "https://www.luogu.com.cn/problem/P1000"
+      },
+      {
+        "original_id": "P1001",
+        "title": "A+B Problem",
+        "url": "https://www.luogu.com.cn/problem/P1001"
+      },
+      {
+        "original_id": "B2005",
+        "title": "字符三角形",
+        "url": "https://www.luogu.com.cn/problem/B2005"
+      },
+      {
+        "original_id": "P5703",
+        "title": "苹果采购",
+        "url": "https://www.luogu.com.cn/problem/P5703"
+      },
+      {
+        "original_id": "P5704",
+        "title": "字母转换",
+        "url": "https://www.luogu.com.cn/problem/P5704"
+      },
+      {
+        "original_id": "P5705",
+        "title": "数字反转",
+        "url": "https://www.luogu.com.cn/problem/P5705"
+      },
+      {
+        "original_id": "P5706",
+        "title": "再分肥宅水",
+        "url": "https://www.luogu.com.cn/problem/P5706"
+      },
+      {
+        "original_id": "P5708",
+        "title": "三角形面积",
+        "url": "https://www.luogu.com.cn/problem/P5708"
+      },
+      {
+        "original_id": "P5707",
+        "title": "上学迟到",
+        "url": "https://www.luogu.com.cn/problem/P5707"
+      },
+      {
+        "original_id": "B2029",
+        "title": "大象喝水",
+        "url": "https://www.luogu.com.cn/problem/B2029"
+      },
+      {
+        "original_id": "P1425",
+        "title": "小鱼的游泳时间",
+        "url": "https://www.luogu.com.cn/problem/P1425"
+      },
+      {
+        "original_id": "P1421",
+        "title": "小玉买文具",
+        "url": "https://www.luogu.com.cn/problem/P1421"
+      },
+      {
+        "original_id": "P3954",
+        "title": "成绩",
+        "url": "https://www.luogu.com.cn/problem/P3954"
+      }
+    ],
+    "category": "语法基础",
+    "source_kind": "官方题单",
+    "prerequisites": "从基础语法起步，按自己的进度练习。",
+    "references": []
+  },
+  {
+    "id": "luogu-107",
+    "version": "2026-11-01",
+    "title": "洛谷 · 排序",
+    "platform": "luogu",
+    "level": "基础算法",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/107",
+    "checked_at": "2026-11-01",
+    "description": "依照洛谷官方题单的题目顺序练习排序。",
+    "problems": [
+      {
+        "original_id": "P1271",
+        "title": "选举学生会",
+        "url": "https://www.luogu.com.cn/problem/P1271"
+      },
+      {
+        "original_id": "P1177",
+        "title": "排序",
+        "url": "https://www.luogu.com.cn/problem/P1177"
+      },
+      {
+        "original_id": "P1923",
+        "title": "求第 k 小的数",
+        "url": "https://www.luogu.com.cn/problem/P1923"
+      },
+      {
+        "original_id": "P1059",
+        "title": "明明的随机数",
+        "url": "https://www.luogu.com.cn/problem/P1059"
+      },
+      {
+        "original_id": "P1093",
+        "title": "奖学金",
+        "url": "https://www.luogu.com.cn/problem/P1093"
+      },
+      {
+        "original_id": "P1781",
+        "title": "宇宙总统",
+        "url": "https://www.luogu.com.cn/problem/P1781"
+      },
+      {
+        "original_id": "P2676",
+        "title": "Bookshelf B",
+        "url": "https://www.luogu.com.cn/problem/P2676"
+      },
+      {
+        "original_id": "P1116",
+        "title": "车厢重组",
+        "url": "https://www.luogu.com.cn/problem/P1116"
+      },
+      {
+        "original_id": "P1152",
+        "title": "欢乐的跳",
+        "url": "https://www.luogu.com.cn/problem/P1152"
+      },
+      {
+        "original_id": "P1068",
+        "title": "分数线划定",
+        "url": "https://www.luogu.com.cn/problem/P1068"
+      },
+      {
+        "original_id": "P5143",
+        "title": "攀爬者",
+        "url": "https://www.luogu.com.cn/problem/P5143"
+      },
+      {
+        "original_id": "P1104",
+        "title": "生日",
+        "url": "https://www.luogu.com.cn/problem/P1104"
+      }
+    ],
+    "category": "基础算法",
+    "source_kind": "官方题单",
+    "prerequisites": "已掌握循环、数组和基本函数。",
+    "references": []
+  },
+  {
+    "id": "luogu-111",
+    "version": "2026-11-01",
+    "title": "洛谷 · 二分查找与二分答案",
+    "platform": "luogu",
+    "level": "基础算法",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/111",
+    "checked_at": "2026-11-01",
+    "description": "依照洛谷官方题单的题目顺序练习二分查找与二分答案。",
+    "problems": [
+      {
+        "original_id": "P2249",
+        "title": "查找",
+        "url": "https://www.luogu.com.cn/problem/P2249"
+      },
+      {
+        "original_id": "P1102",
+        "title": "A-B 数对",
+        "url": "https://www.luogu.com.cn/problem/P1102"
+      },
+      {
+        "original_id": "P1873",
+        "title": "EKO / 砍树",
+        "url": "https://www.luogu.com.cn/problem/P1873"
+      },
+      {
+        "original_id": "P1024",
+        "title": "一元三次方程求解",
+        "url": "https://www.luogu.com.cn/problem/P1024"
+      },
+      {
+        "original_id": "P1678",
+        "title": "烦恼的高考志愿",
+        "url": "https://www.luogu.com.cn/problem/P1678"
+      },
+      {
+        "original_id": "P2440",
+        "title": "木材加工",
+        "url": "https://www.luogu.com.cn/problem/P2440"
+      },
+      {
+        "original_id": "P2678",
+        "title": "跳石头",
+        "url": "https://www.luogu.com.cn/problem/P2678"
+      },
+      {
+        "original_id": "P3853",
+        "title": "路标设置",
+        "url": "https://www.luogu.com.cn/problem/P3853"
+      },
+      {
+        "original_id": "P1182",
+        "title": "数列分段 Section II",
+        "url": "https://www.luogu.com.cn/problem/P1182"
+      },
+      {
+        "original_id": "P1163",
+        "title": "银行贷款",
+        "url": "https://www.luogu.com.cn/problem/P1163"
+      },
+      {
+        "original_id": "P3743",
+        "title": "小鸟的设备",
+        "url": "https://www.luogu.com.cn/problem/P3743"
+      }
+    ],
+    "category": "基础算法",
+    "source_kind": "官方题单",
+    "prerequisites": "已掌握循环、数组和基本函数。",
+    "references": []
+  },
+  {
+    "id": "luogu-112",
+    "version": "2026-11-01",
+    "title": "洛谷 · 搜索",
+    "platform": "luogu",
+    "level": "基础算法",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/112",
+    "checked_at": "2026-11-01",
+    "description": "依照洛谷官方题单的题目顺序练习搜索。",
+    "problems": [
+      {
+        "original_id": "P1219",
+        "title": "八皇后 Checker Challenge",
+        "url": "https://www.luogu.com.cn/problem/P1219"
+      },
+      {
+        "original_id": "P2392",
+        "title": "kkksc03 考前临时抱佛脚",
+        "url": "https://www.luogu.com.cn/problem/P2392"
+      },
+      {
+        "original_id": "P1443",
+        "title": "马的遍历",
+        "url": "https://www.luogu.com.cn/problem/P1443"
+      },
+      {
+        "original_id": "P1135",
+        "title": "奇怪的电梯",
+        "url": "https://www.luogu.com.cn/problem/P1135"
+      },
+      {
+        "original_id": "P2895",
+        "title": "Meteor Shower S",
+        "url": "https://www.luogu.com.cn/problem/P2895"
+      },
+      {
+        "original_id": "P1036",
+        "title": "选数",
+        "url": "https://www.luogu.com.cn/problem/P1036"
+      },
+      {
+        "original_id": "P2036",
+        "title": "PERKET",
+        "url": "https://www.luogu.com.cn/problem/P2036"
+      },
+      {
+        "original_id": "P1433",
+        "title": "吃奶酪",
+        "url": "https://www.luogu.com.cn/problem/P1433"
+      },
+      {
+        "original_id": "P1605",
+        "title": "迷宫",
+        "url": "https://www.luogu.com.cn/problem/P1605"
+      },
+      {
+        "original_id": "P1019",
+        "title": "单词接龙（疑似错题）",
+        "url": "https://www.luogu.com.cn/problem/P1019"
+      },
+      {
+        "original_id": "P1101",
+        "title": "单词方阵",
+        "url": "https://www.luogu.com.cn/problem/P1101"
+      },
+      {
+        "original_id": "P2404",
+        "title": "自然数的拆分问题",
+        "url": "https://www.luogu.com.cn/problem/P2404"
+      },
+      {
+        "original_id": "P1596",
+        "title": "Lake Counting S",
+        "url": "https://www.luogu.com.cn/problem/P1596"
+      },
+      {
+        "original_id": "P1162",
+        "title": "填涂颜色",
+        "url": "https://www.luogu.com.cn/problem/P1162"
+      },
+      {
+        "original_id": "P1032",
+        "title": "字串变换（疑似错题）",
+        "url": "https://www.luogu.com.cn/problem/P1032"
+      },
+      {
+        "original_id": "P1825",
+        "title": "Corn Maze S",
+        "url": "https://www.luogu.com.cn/problem/P1825"
+      }
+    ],
+    "category": "基础算法",
+    "source_kind": "官方题单",
+    "prerequisites": "已掌握循环、数组和基本函数。",
+    "references": []
+  },
+  {
+    "id": "nowcoder-basic-start",
+    "version": "2026-11-01",
+    "title": "牛客 · 基础语法起步",
+    "platform": "nowcoder",
+    "level": "零基础",
+    "coverage": "精选6题，非全部173题",
+    "source_name": "牛客官方编程初学者入门训练",
+    "source_url": "https://www.nowcoder.com/exam/oj/ta?tpId=290",
+    "checked_at": "2026-11-01",
+    "description": "从官方入门训练选取简单输出和基本类型的前6题，依次练习输出、整数、小数和字符。",
+    "problems": [
+      {
+        "original_id": "6dd1bc8539db4b7199f4972a5dc14bd2",
+        "title": "Hello Nowcoder",
+        "url": "https://www.nowcoder.com/practice/6dd1bc8539db4b7199f4972a5dc14bd2"
+      },
+      {
+        "original_id": "5cd9598f28f74521805d2069ce4a108a",
+        "title": "小飞机",
+        "url": "https://www.nowcoder.com/practice/5cd9598f28f74521805d2069ce4a108a"
+      },
+      {
+        "original_id": "df9ee533ef9544bfa382203c812d9b55",
+        "title": "牛牛学说话之-整数",
+        "url": "https://www.nowcoder.com/practice/df9ee533ef9544bfa382203c812d9b55"
+      },
+      {
+        "original_id": "7c3bf58fac1a4eb69fa32c2d2c379bac",
+        "title": "牛牛学说话之-浮点数",
+        "url": "https://www.nowcoder.com/practice/7c3bf58fac1a4eb69fa32c2d2c379bac"
+      },
+      {
+        "original_id": "dc6d23c03cb644a7b5bb60925f4a2521",
+        "title": "牛牛学说话之-字符",
+        "url": "https://www.nowcoder.com/practice/dc6d23c03cb644a7b5bb60925f4a2521"
+      },
+      {
+        "original_id": "6f3e10bcf63240a6b7bde95a22cb4cc4",
+        "title": "牛牛的第二个整数",
+        "url": "https://www.nowcoder.com/practice/6f3e10bcf63240a6b7bde95a22cb4cc4"
+      }
+    ],
+    "category": "语法基础",
+    "source_kind": "工作室整理",
+    "prerequisites": "从基础语法起步，按自己的进度练习。",
+    "references": []
+  },
+  {
+    "id": "codeforces-1352",
+    "version": "2026-11-01",
+    "title": "Codeforces · 首场 Div.4",
+    "platform": "codeforces",
+    "level": "入门综合",
+    "coverage": "完整比赛题组 A–G",
+    "source_name": "Codeforces Round 640 (Div. 4)",
+    "source_url": "https://codeforces.com/contest/1352",
+    "checked_at": "2026-11-01",
+    "description": "按首场Div.4原题序练习数位、奇偶、计数与构造，适合完成语法练习后进行综合训练。",
+    "problems": [
+      {
+        "original_id": "1352A",
+        "title": "Sum of Round Numbers",
+        "url": "https://codeforces.com/problemset/problem/1352/A"
+      },
+      {
+        "original_id": "1352B",
+        "title": "Same Parity Summands",
+        "url": "https://codeforces.com/problemset/problem/1352/B"
+      },
+      {
+        "original_id": "1352C",
+        "title": "K-th Not Divisible by n",
+        "url": "https://codeforces.com/problemset/problem/1352/C"
+      },
+      {
+        "original_id": "1352D",
+        "title": "Alice, Bob and Candies",
+        "url": "https://codeforces.com/problemset/problem/1352/D"
+      },
+      {
+        "original_id": "1352E",
+        "title": "Special Elements",
+        "url": "https://codeforces.com/problemset/problem/1352/E"
+      },
+      {
+        "original_id": "1352F",
+        "title": "Binary String Reconstruction",
+        "url": "https://codeforces.com/problemset/problem/1352/F"
+      },
+      {
+        "original_id": "1352G",
+        "title": "Special Permutation",
+        "url": "https://codeforces.com/problemset/problem/1352/G"
+      }
+    ],
+    "category": "综合训练",
+    "source_kind": "官方题单",
+    "prerequisites": "已掌握循环、数组和基本函数。",
+    "references": []
+  },
+  {
+    "id": "luogu-104",
+    "version": "2026-11-01",
+    "title": "洛谷 · 字符串",
+    "platform": "luogu",
+    "category": "字符串",
+    "source_kind": "官方题单",
+    "level": "零基础",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/104",
+    "checked_at": "2026-11-01",
+    "prerequisites": "掌握循环、字符与数组。",
+    "description": "从字符转换走向文本处理，练习统计、解析与格式控制。",
+    "references": [],
+    "problems": [
+      {
+        "original_id": "P5733",
+        "title": "自动修正",
+        "url": "https://www.luogu.com.cn/problem/P5733"
+      },
+      {
+        "original_id": "P1914",
+        "title": "小书童——凯撒密码",
+        "url": "https://www.luogu.com.cn/problem/P1914"
+      },
+      {
+        "original_id": "P1125",
+        "title": "笨小猴",
+        "url": "https://www.luogu.com.cn/problem/P1125"
+      },
+      {
+        "original_id": "P1957",
+        "title": "口算练习题",
+        "url": "https://www.luogu.com.cn/problem/P1957"
+      },
+      {
+        "original_id": "P5015",
+        "title": "标题统计",
+        "url": "https://www.luogu.com.cn/problem/P5015"
+      },
+      {
+        "original_id": "P5734",
+        "title": "文字处理软件",
+        "url": "https://www.luogu.com.cn/problem/P5734"
+      },
+      {
+        "original_id": "P1308",
+        "title": "统计单词数",
+        "url": "https://www.luogu.com.cn/problem/P1308"
+      },
+      {
+        "original_id": "P1765",
+        "title": "手机",
+        "url": "https://www.luogu.com.cn/problem/P1765"
+      },
+      {
+        "original_id": "P3741",
+        "title": "小果的键盘",
+        "url": "https://www.luogu.com.cn/problem/P3741"
+      },
+      {
+        "original_id": "P1321",
+        "title": "单词覆盖还原",
+        "url": "https://www.luogu.com.cn/problem/P1321"
+      },
+      {
+        "original_id": "P1553",
+        "title": "数字反转（升级版）",
+        "url": "https://www.luogu.com.cn/problem/P1553"
+      },
+      {
+        "original_id": "P1603",
+        "title": "斯诺登的密码",
+        "url": "https://www.luogu.com.cn/problem/P1603"
+      },
+      {
+        "original_id": "P1200",
+        "title": "Your Ride Is Here",
+        "url": "https://www.luogu.com.cn/problem/P1200"
+      },
+      {
+        "original_id": "P1597",
+        "title": "语句解析",
+        "url": "https://www.luogu.com.cn/problem/P1597"
+      },
+      {
+        "original_id": "P1598",
+        "title": "垂直柱状图 Vertical Histogram",
+        "url": "https://www.luogu.com.cn/problem/P1598"
+      }
+    ]
+  },
+  {
+    "id": "luogu-109",
+    "version": "2026-11-01",
+    "title": "洛谷 · 递推与递归",
+    "platform": "luogu",
+    "category": "基础算法",
+    "source_kind": "官方题单",
+    "level": "基础算法",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/109",
+    "checked_at": "2026-11-01",
+    "prerequisites": "会编写函数，理解递归终止条件。",
+    "description": "通过拆分子问题与确定边界，为搜索和动态规划打基础。",
+    "references": [
+      {
+        "label": "CSDN · guolianggsta 的洛谷配套整理",
+        "url": "https://blog.csdn.net/guolianggsta/article/details/160274634",
+        "relation": "选题方向参考，题目以原站核对为准"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "P1255",
+        "title": "数楼梯",
+        "url": "https://www.luogu.com.cn/problem/P1255"
+      },
+      {
+        "original_id": "P1002",
+        "title": "过河卒",
+        "url": "https://www.luogu.com.cn/problem/P1002"
+      },
+      {
+        "original_id": "P1044",
+        "title": "栈",
+        "url": "https://www.luogu.com.cn/problem/P1044"
+      },
+      {
+        "original_id": "P1028",
+        "title": "数的计算",
+        "url": "https://www.luogu.com.cn/problem/P1028"
+      },
+      {
+        "original_id": "P1464",
+        "title": "Function",
+        "url": "https://www.luogu.com.cn/problem/P1464"
+      },
+      {
+        "original_id": "P1928",
+        "title": "外星密码",
+        "url": "https://www.luogu.com.cn/problem/P1928"
+      },
+      {
+        "original_id": "P2437",
+        "title": "蜜蜂路线",
+        "url": "https://www.luogu.com.cn/problem/P2437"
+      },
+      {
+        "original_id": "P1164",
+        "title": "小 A 点菜",
+        "url": "https://www.luogu.com.cn/problem/P1164"
+      },
+      {
+        "original_id": "P1036",
+        "title": "选数",
+        "url": "https://www.luogu.com.cn/problem/P1036"
+      },
+      {
+        "original_id": "P1990",
+        "title": "覆盖墙壁",
+        "url": "https://www.luogu.com.cn/problem/P1990"
+      },
+      {
+        "original_id": "P3612",
+        "title": "Secret Cow Code S",
+        "url": "https://www.luogu.com.cn/problem/P3612"
+      },
+      {
+        "original_id": "P1259",
+        "title": "黑白棋子的移动",
+        "url": "https://www.luogu.com.cn/problem/P1259"
+      },
+      {
+        "original_id": "P1010",
+        "title": "幂次方",
+        "url": "https://www.luogu.com.cn/problem/P1010"
+      },
+      {
+        "original_id": "P1228",
+        "title": "地毯填补问题",
+        "url": "https://www.luogu.com.cn/problem/P1228"
+      },
+      {
+        "original_id": "P1498",
+        "title": "南蛮图腾",
+        "url": "https://www.luogu.com.cn/problem/P1498"
+      }
+    ]
+  },
+  {
+    "id": "luogu-110",
+    "version": "2026-11-01",
+    "title": "洛谷 · 贪心",
+    "platform": "luogu",
+    "category": "基础算法",
+    "source_kind": "官方题单",
+    "level": "基础算法",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/110",
+    "checked_at": "2026-11-01",
+    "prerequisites": "掌握排序与基本复杂度分析。",
+    "description": "练习局部决策与交换思路，留意排序顺序和贪心成立的条件。",
+    "references": [
+      {
+        "label": "CSDN · guolianggsta 的洛谷配套整理",
+        "url": "https://blog.csdn.net/guolianggsta/article/details/160274634",
+        "relation": "选题方向参考，题目以原站核对为准"
+      },
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "P2240",
+        "title": "部分背包问题",
+        "url": "https://www.luogu.com.cn/problem/P2240"
+      },
+      {
+        "original_id": "P1223",
+        "title": "排队接水",
+        "url": "https://www.luogu.com.cn/problem/P1223"
+      },
+      {
+        "original_id": "P1803",
+        "title": "凌乱的yyy / 线段覆盖",
+        "url": "https://www.luogu.com.cn/problem/P1803"
+      },
+      {
+        "original_id": "P1090",
+        "title": "合并果子",
+        "url": "https://www.luogu.com.cn/problem/P1090"
+      },
+      {
+        "original_id": "P3817",
+        "title": "小 A 的糖果",
+        "url": "https://www.luogu.com.cn/problem/P3817"
+      },
+      {
+        "original_id": "P1106",
+        "title": "删数问题",
+        "url": "https://www.luogu.com.cn/problem/P1106"
+      },
+      {
+        "original_id": "P1478",
+        "title": "陶陶摘苹果（升级版）",
+        "url": "https://www.luogu.com.cn/problem/P1478"
+      },
+      {
+        "original_id": "P5019",
+        "title": "铺设道路",
+        "url": "https://www.luogu.com.cn/problem/P5019"
+      },
+      {
+        "original_id": "P1208",
+        "title": "Mixing Milk",
+        "url": "https://www.luogu.com.cn/problem/P1208"
+      },
+      {
+        "original_id": "P1094",
+        "title": "纪念品分组",
+        "url": "https://www.luogu.com.cn/problem/P1094"
+      },
+      {
+        "original_id": "P4995",
+        "title": "跳跳！",
+        "url": "https://www.luogu.com.cn/problem/P4995"
+      },
+      {
+        "original_id": "P4447",
+        "title": "分组",
+        "url": "https://www.luogu.com.cn/problem/P4447"
+      },
+      {
+        "original_id": "P1080",
+        "title": "国王游戏",
+        "url": "https://www.luogu.com.cn/problem/P1080"
+      },
+      {
+        "original_id": "P1012",
+        "title": "拼数",
+        "url": "https://www.luogu.com.cn/problem/P1012"
+      }
+    ]
+  },
+  {
+    "id": "luogu-113",
+    "version": "2026-11-01",
+    "title": "洛谷 · 栈、队列与线性表",
+    "platform": "luogu",
+    "category": "数据结构",
+    "source_kind": "官方题单",
+    "level": "基础算法",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/113",
+    "checked_at": "2026-11-01",
+    "prerequisites": "掌握数组、循环和基本模拟。",
+    "description": "从顺序存储练到栈、队列和链式关系，关注数据结构的适用场景。",
+    "references": [
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "P3156",
+        "title": "询问学号",
+        "url": "https://www.luogu.com.cn/problem/P3156"
+      },
+      {
+        "original_id": "P3613",
+        "title": "寄包柜",
+        "url": "https://www.luogu.com.cn/problem/P3613"
+      },
+      {
+        "original_id": "P1449",
+        "title": "后缀表达式",
+        "url": "https://www.luogu.com.cn/problem/P1449"
+      },
+      {
+        "original_id": "P1996",
+        "title": "约瑟夫问题",
+        "url": "https://www.luogu.com.cn/problem/P1996"
+      },
+      {
+        "original_id": "P1160",
+        "title": "队列安排",
+        "url": "https://www.luogu.com.cn/problem/P1160"
+      },
+      {
+        "original_id": "P1540",
+        "title": "机器翻译",
+        "url": "https://www.luogu.com.cn/problem/P1540"
+      },
+      {
+        "original_id": "P2058",
+        "title": "海港",
+        "url": "https://www.luogu.com.cn/problem/P2058"
+      },
+      {
+        "original_id": "P1241",
+        "title": "括号序列",
+        "url": "https://www.luogu.com.cn/problem/P1241"
+      },
+      {
+        "original_id": "P4387",
+        "title": "验证栈序列",
+        "url": "https://www.luogu.com.cn/problem/P4387"
+      },
+      {
+        "original_id": "P2234",
+        "title": "营业额统计",
+        "url": "https://www.luogu.com.cn/problem/P2234"
+      }
+    ]
+  },
+  {
+    "id": "luogu-114",
+    "version": "2026-11-01",
+    "title": "洛谷 · 二叉树基础",
+    "platform": "luogu",
+    "category": "数据结构",
+    "source_kind": "官方题单",
+    "level": "基础算法",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/114",
+    "checked_at": "2026-11-01",
+    "prerequisites": "理解递归，掌握栈或队列基础。",
+    "description": "围绕树的表示、深度和遍历，建立递归处理树结构的习惯。",
+    "references": [],
+    "problems": [
+      {
+        "original_id": "P4715",
+        "title": "淘汰赛",
+        "url": "https://www.luogu.com.cn/problem/P4715"
+      },
+      {
+        "original_id": "P4913",
+        "title": "二叉树深度",
+        "url": "https://www.luogu.com.cn/problem/P4913"
+      },
+      {
+        "original_id": "P1827",
+        "title": "美国血统 American Heritage",
+        "url": "https://www.luogu.com.cn/problem/P1827"
+      },
+      {
+        "original_id": "P5076",
+        "title": "普通二叉树（简化版）",
+        "url": "https://www.luogu.com.cn/problem/P5076"
+      },
+      {
+        "original_id": "P1364",
+        "title": "医院设置",
+        "url": "https://www.luogu.com.cn/problem/P1364"
+      },
+      {
+        "original_id": "P1229",
+        "title": "遍历问题",
+        "url": "https://www.luogu.com.cn/problem/P1229"
+      },
+      {
+        "original_id": "P1305",
+        "title": "新二叉树",
+        "url": "https://www.luogu.com.cn/problem/P1305"
+      },
+      {
+        "original_id": "P1030",
+        "title": "求先序排列",
+        "url": "https://www.luogu.com.cn/problem/P1030"
+      },
+      {
+        "original_id": "P3884",
+        "title": "二叉树问题",
+        "url": "https://www.luogu.com.cn/problem/P3884"
+      },
+      {
+        "original_id": "P1185",
+        "title": "绘制二叉树",
+        "url": "https://www.luogu.com.cn/problem/P1185"
+      }
+    ]
+  },
+  {
+    "id": "luogu-115",
+    "version": "2026-11-01",
+    "title": "洛谷 · 集合与并查集",
+    "platform": "luogu",
+    "category": "数据结构",
+    "source_kind": "官方题单",
+    "level": "基础算法",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/115",
+    "checked_at": "2026-11-01",
+    "prerequisites": "掌握数组、映射和递归基础。",
+    "description": "练习集合查询、连通关系和去重；该官方题单也包含哈希与映射练习。",
+    "references": [
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "P1551",
+        "title": "亲戚",
+        "url": "https://www.luogu.com.cn/problem/P1551"
+      },
+      {
+        "original_id": "P1536",
+        "title": "村村通",
+        "url": "https://www.luogu.com.cn/problem/P1536"
+      },
+      {
+        "original_id": "P3370",
+        "title": "字符串哈希",
+        "url": "https://www.luogu.com.cn/problem/P3370"
+      },
+      {
+        "original_id": "P3405",
+        "title": "Cities and States S",
+        "url": "https://www.luogu.com.cn/problem/P3405"
+      },
+      {
+        "original_id": "P5250",
+        "title": "木材仓库",
+        "url": "https://www.luogu.com.cn/problem/P5250"
+      },
+      {
+        "original_id": "P5266",
+        "title": "学籍管理",
+        "url": "https://www.luogu.com.cn/problem/P5266"
+      },
+      {
+        "original_id": "P1102",
+        "title": "A-B 数对",
+        "url": "https://www.luogu.com.cn/problem/P1102"
+      },
+      {
+        "original_id": "P1918",
+        "title": "保龄球",
+        "url": "https://www.luogu.com.cn/problem/P1918"
+      },
+      {
+        "original_id": "P1525",
+        "title": "关押罪犯",
+        "url": "https://www.luogu.com.cn/problem/P1525"
+      },
+      {
+        "original_id": "P1621",
+        "title": "集合",
+        "url": "https://www.luogu.com.cn/problem/P1621"
+      },
+      {
+        "original_id": "P1892",
+        "title": "团伙 (Day 2)",
+        "url": "https://www.luogu.com.cn/problem/P1892"
+      },
+      {
+        "original_id": "P1955",
+        "title": "程序自动分析",
+        "url": "https://www.luogu.com.cn/problem/P1955"
+      },
+      {
+        "original_id": "P4305",
+        "title": "不重复数字",
+        "url": "https://www.luogu.com.cn/problem/P4305"
+      },
+      {
+        "original_id": "P3879",
+        "title": "阅读理解",
+        "url": "https://www.luogu.com.cn/problem/P3879"
+      },
+      {
+        "original_id": "P2814",
+        "title": "家谱",
+        "url": "https://www.luogu.com.cn/problem/P2814"
+      }
+    ]
+  },
+  {
+    "id": "luogu-116",
+    "version": "2026-11-01",
+    "title": "洛谷 · 图的遍历与拓扑入门",
+    "platform": "luogu",
+    "category": "图论",
+    "source_kind": "官方题单",
+    "level": "基础算法",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/116",
+    "checked_at": "2026-11-01",
+    "prerequisites": "掌握DFS/BFS和队列，了解邻接表。",
+    "description": "从图的存储和遍历出发，继续练习有向图关系与拓扑处理。",
+    "references": [
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "P5318",
+        "title": "查找文献",
+        "url": "https://www.luogu.com.cn/problem/P5318"
+      },
+      {
+        "original_id": "P3916",
+        "title": "图的遍历",
+        "url": "https://www.luogu.com.cn/problem/P3916"
+      },
+      {
+        "original_id": "P1113",
+        "title": "杂务",
+        "url": "https://www.luogu.com.cn/problem/P1113"
+      },
+      {
+        "original_id": "P4017",
+        "title": "最大食物链计数",
+        "url": "https://www.luogu.com.cn/problem/P4017"
+      },
+      {
+        "original_id": "P1807",
+        "title": "最长路",
+        "url": "https://www.luogu.com.cn/problem/P1807"
+      },
+      {
+        "original_id": "P1127",
+        "title": "词链",
+        "url": "https://www.luogu.com.cn/problem/P1127"
+      },
+      {
+        "original_id": "P2853",
+        "title": "Cow Picnic S",
+        "url": "https://www.luogu.com.cn/problem/P2853"
+      },
+      {
+        "original_id": "P1363",
+        "title": "幻象迷宫",
+        "url": "https://www.luogu.com.cn/problem/P1363"
+      },
+      {
+        "original_id": "P1347",
+        "title": "排序",
+        "url": "https://www.luogu.com.cn/problem/P1347"
+      },
+      {
+        "original_id": "P1983",
+        "title": "车站分级",
+        "url": "https://www.luogu.com.cn/problem/P1983"
+      }
+    ]
+  },
+  {
+    "id": "luogu-117",
+    "version": "2026-11-01",
+    "title": "洛谷 · 基础数学与数论",
+    "platform": "luogu",
+    "category": "数学",
+    "source_kind": "官方题单",
+    "level": "基础算法",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/117",
+    "checked_at": "2026-11-01",
+    "prerequisites": "掌握循环、取模和整数运算。",
+    "description": "覆盖进制、计数、素数、公约数等常见基础数学模型，后半段可作为提高练习。",
+    "references": [
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "P1143",
+        "title": "进制转换",
+        "url": "https://www.luogu.com.cn/problem/P1143"
+      },
+      {
+        "original_id": "P1469",
+        "title": "找筷子",
+        "url": "https://www.luogu.com.cn/problem/P1469"
+      },
+      {
+        "original_id": "P1100",
+        "title": "高低位交换",
+        "url": "https://www.luogu.com.cn/problem/P1100"
+      },
+      {
+        "original_id": "P1017",
+        "title": "进制转换",
+        "url": "https://www.luogu.com.cn/problem/P1017"
+      },
+      {
+        "original_id": "P1866",
+        "title": "编号",
+        "url": "https://www.luogu.com.cn/problem/P1866"
+      },
+      {
+        "original_id": "P2822",
+        "title": "组合数问题",
+        "url": "https://www.luogu.com.cn/problem/P2822"
+      },
+      {
+        "original_id": "P2789",
+        "title": "直线交点数",
+        "url": "https://www.luogu.com.cn/problem/P2789"
+      },
+      {
+        "original_id": "P3913",
+        "title": "车的攻击",
+        "url": "https://www.luogu.com.cn/problem/P3913"
+      },
+      {
+        "original_id": "P2638",
+        "title": "安全系统",
+        "url": "https://www.luogu.com.cn/problem/P2638"
+      },
+      {
+        "original_id": "P1246",
+        "title": "编码",
+        "url": "https://www.luogu.com.cn/problem/P1246"
+      },
+      {
+        "original_id": "P2926",
+        "title": "Patting Heads S",
+        "url": "https://www.luogu.com.cn/problem/P2926"
+      },
+      {
+        "original_id": "P3383",
+        "title": "线性筛素数",
+        "url": "https://www.luogu.com.cn/problem/P3383"
+      },
+      {
+        "original_id": "P1835",
+        "title": "素数密度",
+        "url": "https://www.luogu.com.cn/problem/P1835"
+      },
+      {
+        "original_id": "P1029",
+        "title": "最大公约数和最小公倍数问题",
+        "url": "https://www.luogu.com.cn/problem/P1029"
+      },
+      {
+        "original_id": "P1072",
+        "title": "Hankson 的趣味题",
+        "url": "https://www.luogu.com.cn/problem/P1072"
+      },
+      {
+        "original_id": "P1069",
+        "title": "细胞分裂",
+        "url": "https://www.luogu.com.cn/problem/P1069"
+      },
+      {
+        "original_id": "P1572",
+        "title": "计算分数",
+        "url": "https://www.luogu.com.cn/problem/P1572"
+      },
+      {
+        "original_id": "P4057",
+        "title": "晨跑",
+        "url": "https://www.luogu.com.cn/problem/P4057"
+      },
+      {
+        "original_id": "P1414",
+        "title": "又是毕业季II",
+        "url": "https://www.luogu.com.cn/problem/P1414"
+      },
+      {
+        "original_id": "P2651",
+        "title": "添加括号III",
+        "url": "https://www.luogu.com.cn/problem/P2651"
+      },
+      {
+        "original_id": "P2660",
+        "title": "zzc 种田",
+        "url": "https://www.luogu.com.cn/problem/P2660"
+      },
+      {
+        "original_id": "P3601",
+        "title": "签到题",
+        "url": "https://www.luogu.com.cn/problem/P3601"
+      },
+      {
+        "original_id": "P1403",
+        "title": "约数研究",
+        "url": "https://www.luogu.com.cn/problem/P1403"
+      },
+      {
+        "original_id": "P1593",
+        "title": "因子和",
+        "url": "https://www.luogu.com.cn/problem/P1593"
+      }
+    ]
+  },
+  {
+    "id": "luogu-200",
+    "version": "2026-11-01",
+    "title": "洛谷 · 前缀和、差分与离散化",
+    "platform": "luogu",
+    "category": "数据结构",
+    "source_kind": "官方题单",
+    "level": "进阶训练",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/200",
+    "checked_at": "2026-11-01",
+    "prerequisites": "掌握数组、排序和二分。",
+    "description": "把区间查询与批量修改转化为前缀和或差分，逐步练习二维和离散化应用。",
+    "references": [
+      {
+        "label": "CSDN · guolianggsta 的洛谷配套整理",
+        "url": "https://blog.csdn.net/guolianggsta/article/details/160274634",
+        "relation": "选题方向参考，题目以原站核对为准"
+      },
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "P8218",
+        "title": "求区间和",
+        "url": "https://www.luogu.com.cn/problem/P8218"
+      },
+      {
+        "original_id": "P1719",
+        "title": "最大加权矩形",
+        "url": "https://www.luogu.com.cn/problem/P1719"
+      },
+      {
+        "original_id": "P1314",
+        "title": "聪明的质监员",
+        "url": "https://www.luogu.com.cn/problem/P1314"
+      },
+      {
+        "original_id": "P2367",
+        "title": "语文成绩",
+        "url": "https://www.luogu.com.cn/problem/P2367"
+      },
+      {
+        "original_id": "P3397",
+        "title": "地毯",
+        "url": "https://www.luogu.com.cn/problem/P3397"
+      },
+      {
+        "original_id": "P1496",
+        "title": "火烧赤壁",
+        "url": "https://www.luogu.com.cn/problem/P1496"
+      },
+      {
+        "original_id": "P1955",
+        "title": "程序自动分析",
+        "url": "https://www.luogu.com.cn/problem/P1955"
+      },
+      {
+        "original_id": "P1884",
+        "title": "Overplanting S",
+        "url": "https://www.luogu.com.cn/problem/P1884"
+      },
+      {
+        "original_id": "P2004",
+        "title": "领地选择",
+        "url": "https://www.luogu.com.cn/problem/P2004"
+      },
+      {
+        "original_id": "P3017",
+        "title": "Brownie Slicing G",
+        "url": "https://www.luogu.com.cn/problem/P3017"
+      },
+      {
+        "original_id": "P3406",
+        "title": "海底高铁",
+        "url": "https://www.luogu.com.cn/problem/P3406"
+      },
+      {
+        "original_id": "P1083",
+        "title": "借教室",
+        "url": "https://www.luogu.com.cn/problem/P1083"
+      },
+      {
+        "original_id": "P2882",
+        "title": "Face The Right Way G",
+        "url": "https://www.luogu.com.cn/problem/P2882"
+      },
+      {
+        "original_id": "P4552",
+        "title": "IncDec Sequence",
+        "url": "https://www.luogu.com.cn/problem/P4552"
+      },
+      {
+        "original_id": "P3029",
+        "title": "Cow Lineup S",
+        "url": "https://www.luogu.com.cn/problem/P3029"
+      },
+      {
+        "original_id": "P1904",
+        "title": "天际线",
+        "url": "https://www.luogu.com.cn/problem/P1904"
+      },
+      {
+        "original_id": "P4375",
+        "title": "Out of Sorts G",
+        "url": "https://www.luogu.com.cn/problem/P4375"
+      },
+      {
+        "original_id": "P5937",
+        "title": "Parity Game",
+        "url": "https://www.luogu.com.cn/problem/P5937"
+      }
+    ]
+  },
+  {
+    "id": "luogu-208",
+    "version": "2026-11-01",
+    "title": "洛谷 · 最短路",
+    "platform": "luogu",
+    "category": "图论",
+    "source_kind": "官方题单",
+    "level": "进阶训练",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/208",
+    "checked_at": "2026-11-01",
+    "prerequisites": "掌握邻接表、堆、图遍历及复杂度分析。",
+    "description": "从单源最短路模板进入分层图、负环和差分约束；保留原站数据有误提示。",
+    "references": [
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "P4779",
+        "title": "单源最短路径（标准版）",
+        "url": "https://www.luogu.com.cn/problem/P4779"
+      },
+      {
+        "original_id": "P4568",
+        "title": "飞行路线",
+        "url": "https://www.luogu.com.cn/problem/P4568"
+      },
+      {
+        "original_id": "P3385",
+        "title": "负环",
+        "url": "https://www.luogu.com.cn/problem/P3385"
+      },
+      {
+        "original_id": "P5960",
+        "title": "差分约束",
+        "url": "https://www.luogu.com.cn/problem/P5960"
+      },
+      {
+        "original_id": "P2865",
+        "title": "Roadblocks G",
+        "url": "https://www.luogu.com.cn/problem/P2865"
+      },
+      {
+        "original_id": "P2910",
+        "title": "Clear And Present Danger S",
+        "url": "https://www.luogu.com.cn/problem/P2910"
+      },
+      {
+        "original_id": "B3611",
+        "title": "传递闭包",
+        "url": "https://www.luogu.com.cn/problem/B3611"
+      },
+      {
+        "original_id": "P1144",
+        "title": "最短路计数",
+        "url": "https://www.luogu.com.cn/problem/P1144"
+      },
+      {
+        "original_id": "P1875",
+        "title": "佳佳的魔法药水【数据有误】",
+        "url": "https://www.luogu.com.cn/problem/P1875"
+      },
+      {
+        "original_id": "P1462",
+        "title": "通往奥格瑞玛的道路",
+        "url": "https://www.luogu.com.cn/problem/P1462"
+      },
+      {
+        "original_id": "P1073",
+        "title": "最优贸易",
+        "url": "https://www.luogu.com.cn/problem/P1073"
+      },
+      {
+        "original_id": "P1993",
+        "title": "小 K 的农场",
+        "url": "https://www.luogu.com.cn/problem/P1993"
+      },
+      {
+        "original_id": "P3275",
+        "title": "糖果",
+        "url": "https://www.luogu.com.cn/problem/P3275"
+      },
+      {
+        "original_id": "P6464",
+        "title": "传送门",
+        "url": "https://www.luogu.com.cn/problem/P6464"
+      },
+      {
+        "original_id": "P3403",
+        "title": "跳楼机",
+        "url": "https://www.luogu.com.cn/problem/P3403"
+      },
+      {
+        "original_id": "P1119",
+        "title": "灾后重建",
+        "url": "https://www.luogu.com.cn/problem/P1119"
+      },
+      {
+        "original_id": "P1037",
+        "title": "产生数",
+        "url": "https://www.luogu.com.cn/problem/P1037"
+      },
+      {
+        "original_id": "P2419",
+        "title": "Cow Contest S",
+        "url": "https://www.luogu.com.cn/problem/P2419"
+      },
+      {
+        "original_id": "P2047",
+        "title": "社交网络",
+        "url": "https://www.luogu.com.cn/problem/P2047"
+      }
+    ]
+  },
+  {
+    "id": "luogu-211",
+    "version": "2026-11-01",
+    "title": "洛谷 · 动态规划入门与背包",
+    "platform": "luogu",
+    "category": "动态规划",
+    "source_kind": "官方题单",
+    "level": "进阶训练",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/211",
+    "checked_at": "2026-11-01",
+    "prerequisites": "理解递推与记忆化，掌握数组。",
+    "description": "从状态与转移入手，练习路径、线性模型和背包问题。",
+    "references": [
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "P2842",
+        "title": "纸币问题 1",
+        "url": "https://www.luogu.com.cn/problem/P2842"
+      },
+      {
+        "original_id": "P1216",
+        "title": "Number Triangles",
+        "url": "https://www.luogu.com.cn/problem/P1216"
+      },
+      {
+        "original_id": "P2840",
+        "title": "纸币问题 2",
+        "url": "https://www.luogu.com.cn/problem/P2840"
+      },
+      {
+        "original_id": "P2834",
+        "title": "纸币问题 3",
+        "url": "https://www.luogu.com.cn/problem/P2834"
+      },
+      {
+        "original_id": "P1048",
+        "title": "采药",
+        "url": "https://www.luogu.com.cn/problem/P1048"
+      },
+      {
+        "original_id": "P2196",
+        "title": "挖地雷",
+        "url": "https://www.luogu.com.cn/problem/P2196"
+      },
+      {
+        "original_id": "P1434",
+        "title": "滑雪",
+        "url": "https://www.luogu.com.cn/problem/P1434"
+      },
+      {
+        "original_id": "P4017",
+        "title": "最大食物链计数",
+        "url": "https://www.luogu.com.cn/problem/P4017"
+      },
+      {
+        "original_id": "P1115",
+        "title": "最大子段和",
+        "url": "https://www.luogu.com.cn/problem/P1115"
+      },
+      {
+        "original_id": "P1802",
+        "title": "5 倍经验日",
+        "url": "https://www.luogu.com.cn/problem/P1802"
+      },
+      {
+        "original_id": "P1002",
+        "title": "过河卒",
+        "url": "https://www.luogu.com.cn/problem/P1002"
+      },
+      {
+        "original_id": "P1049",
+        "title": "装箱问题",
+        "url": "https://www.luogu.com.cn/problem/P1049"
+      },
+      {
+        "original_id": "P1616",
+        "title": "疯狂的采药",
+        "url": "https://www.luogu.com.cn/problem/P1616"
+      },
+      {
+        "original_id": "P1164",
+        "title": "小 A 点菜",
+        "url": "https://www.luogu.com.cn/problem/P1164"
+      },
+      {
+        "original_id": "P1077",
+        "title": "摆花",
+        "url": "https://www.luogu.com.cn/problem/P1077"
+      },
+      {
+        "original_id": "P3842",
+        "title": "线段",
+        "url": "https://www.luogu.com.cn/problem/P3842"
+      },
+      {
+        "original_id": "P1064",
+        "title": "金明的预算方案",
+        "url": "https://www.luogu.com.cn/problem/P1064"
+      },
+      {
+        "original_id": "P2392",
+        "title": "kkksc03 考前临时抱佛脚",
+        "url": "https://www.luogu.com.cn/problem/P2392"
+      }
+    ]
+  },
+  {
+    "id": "luogu-212",
+    "version": "2026-11-01",
+    "title": "洛谷 · 线性状态动态规划",
+    "platform": "luogu",
+    "category": "动态规划",
+    "source_kind": "官方题单",
+    "level": "专项提高",
+    "coverage": "完整题单",
+    "source_name": "洛谷官方教材配套题单",
+    "source_url": "https://www.luogu.com.cn/training/212",
+    "checked_at": "2026-11-01",
+    "prerequisites": "建议先完成动态规划入门，理解背包和子序列。",
+    "description": "练习序列与网格上的状态设计；部分题目需要状态压缩或转移优化。",
+    "references": [
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "P1020",
+        "title": "导弹拦截",
+        "url": "https://www.luogu.com.cn/problem/P1020"
+      },
+      {
+        "original_id": "P2285",
+        "title": "打鼹鼠",
+        "url": "https://www.luogu.com.cn/problem/P2285"
+      },
+      {
+        "original_id": "P1725",
+        "title": "琪露诺",
+        "url": "https://www.luogu.com.cn/problem/P1725"
+      },
+      {
+        "original_id": "P4933",
+        "title": "大师",
+        "url": "https://www.luogu.com.cn/problem/P4933"
+      },
+      {
+        "original_id": "P1874",
+        "title": "快速求和",
+        "url": "https://www.luogu.com.cn/problem/P1874"
+      },
+      {
+        "original_id": "P2758",
+        "title": "编辑距离",
+        "url": "https://www.luogu.com.cn/problem/P2758"
+      },
+      {
+        "original_id": "P1439",
+        "title": "两个排列的最长公共子序列",
+        "url": "https://www.luogu.com.cn/problem/P1439"
+      },
+      {
+        "original_id": "P2679",
+        "title": "子串",
+        "url": "https://www.luogu.com.cn/problem/P2679"
+      },
+      {
+        "original_id": "P1544",
+        "title": "三倍经验",
+        "url": "https://www.luogu.com.cn/problem/P1544"
+      },
+      {
+        "original_id": "P1004",
+        "title": "方格取数",
+        "url": "https://www.luogu.com.cn/problem/P1004"
+      },
+      {
+        "original_id": "P1091",
+        "title": "合唱队形",
+        "url": "https://www.luogu.com.cn/problem/P1091"
+      },
+      {
+        "original_id": "P1854",
+        "title": "花店橱窗布置",
+        "url": "https://www.luogu.com.cn/problem/P1854"
+      },
+      {
+        "original_id": "P1833",
+        "title": "樱花",
+        "url": "https://www.luogu.com.cn/problem/P1833"
+      },
+      {
+        "original_id": "P2340",
+        "title": "Cow Exhibition G",
+        "url": "https://www.luogu.com.cn/problem/P2340"
+      },
+      {
+        "original_id": "P1541",
+        "title": "乌龟棋",
+        "url": "https://www.luogu.com.cn/problem/P1541"
+      },
+      {
+        "original_id": "P4310",
+        "title": "绝世好题",
+        "url": "https://www.luogu.com.cn/problem/P4310"
+      },
+      {
+        "original_id": "P3147",
+        "title": "262144 P",
+        "url": "https://www.luogu.com.cn/problem/P3147"
+      }
+    ]
+  },
+  {
+    "id": "nowcoder-basic-branch",
+    "version": "2026-11-01",
+    "title": "牛客 · 分支判断起步",
+    "platform": "nowcoder",
+    "category": "语法基础",
+    "source_kind": "工作室整理",
+    "level": "零基础",
+    "coverage": "精选4题，非全部173题",
+    "source_name": "牛客官方编程初学者入门训练",
+    "source_url": "https://www.nowcoder.com/exam/oj/ta?tpId=290",
+    "checked_at": "2026-11-01",
+    "prerequisites": "建议先完成基础语法起步6题。",
+    "description": "从官方训练选取4道条件判断题，练习边界、奇偶和闰年。",
+    "references": [
+      {
+        "label": "牛客 · 王清楚新手学习路线",
+        "url": "https://ac.nowcoder.com/discuss/817596",
+        "relation": "学习顺序参考，不是原700题题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "557cc54704bb4d56b73b62d1a5455331",
+        "title": "你是天才吗？",
+        "url": "https://www.nowcoder.com/practice/557cc54704bb4d56b73b62d1a5455331"
+      },
+      {
+        "original_id": "56513524333148b38945e1989bc7df4e",
+        "title": "及格分数",
+        "url": "https://www.nowcoder.com/practice/56513524333148b38945e1989bc7df4e"
+      },
+      {
+        "original_id": "a8b018667e274af29b5f76a6673450fc",
+        "title": "判断整数奇偶性",
+        "url": "https://www.nowcoder.com/practice/a8b018667e274af29b5f76a6673450fc"
+      },
+      {
+        "original_id": "a7bcbe3cb86f435d9617dfdd20a16714",
+        "title": "判断闰年",
+        "url": "https://www.nowcoder.com/practice/a7bcbe3cb86f435d9617dfdd20a16714"
+      }
+    ]
+  },
+  {
+    "id": "nowcoder-basic-loop",
+    "version": "2026-11-01",
+    "title": "牛客 · 循环与计数起步",
+    "platform": "nowcoder",
+    "category": "语法基础",
+    "source_kind": "工作室整理",
+    "level": "零基础",
+    "coverage": "精选4题，非全部173题",
+    "source_name": "牛客官方编程初学者入门训练",
+    "source_url": "https://www.nowcoder.com/exam/oj/ta?tpId=290",
+    "checked_at": "2026-11-01",
+    "prerequisites": "建议先完成基础语法起步6题。",
+    "description": "从官方训练选取4道循环相关题，练习重复输出、求和与计数。",
+    "references": [
+      {
+        "label": "牛客 · 王清楚新手学习路线",
+        "url": "https://ac.nowcoder.com/discuss/817596",
+        "relation": "学习顺序参考，不是原700题题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "659248911f4f4a60bcc7e0892f91c268",
+        "title": "KiKi说祝福语",
+        "url": "https://www.nowcoder.com/practice/659248911f4f4a60bcc7e0892f91c268"
+      },
+      {
+        "original_id": "ce0b2eacd3d04647831358c2876e44ff",
+        "title": "小乐乐求和",
+        "url": "https://www.nowcoder.com/practice/ce0b2eacd3d04647831358c2876e44ff"
+      },
+      {
+        "original_id": "04de8eb0ecab426fa6be3ae99af17210",
+        "title": "奇偶统计",
+        "url": "https://www.nowcoder.com/practice/04de8eb0ecab426fa6be3ae99af17210"
+      },
+      {
+        "original_id": "ff797e49df674c049021e8be2ab026e6",
+        "title": "乘法表",
+        "url": "https://www.nowcoder.com/practice/ff797e49df674c049021e8be2ab026e6"
+      }
+    ]
+  },
+  {
+    "id": "atcoder-dp-a-h",
+    "version": "2026-11-01",
+    "title": "AtCoder DP · 基础状态 A–H",
+    "platform": "atcoder",
+    "category": "动态规划",
+    "source_kind": "工作室整理",
+    "level": "进阶训练",
+    "coverage": "官方26题分段：A–H，本段8题",
+    "source_name": "AtCoder Educational DP Contest（官方课程）",
+    "source_url": "https://atcoder.jp/contests/dp/tasks",
+    "checked_at": "2026-11-01",
+    "prerequisites": "理解递推、基本背包与图遍历。",
+    "description": "覆盖线性DP、背包、LCS、DAG和网格路径，按官方题序练习。",
+    "references": [
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "dp_a",
+        "title": "Frog 1",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_a"
+      },
+      {
+        "original_id": "dp_b",
+        "title": "Frog 2",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_b"
+      },
+      {
+        "original_id": "dp_c",
+        "title": "Vacation",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_c"
+      },
+      {
+        "original_id": "dp_d",
+        "title": "Knapsack 1",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_d"
+      },
+      {
+        "original_id": "dp_e",
+        "title": "Knapsack 2",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_e"
+      },
+      {
+        "original_id": "dp_f",
+        "title": "LCS",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_f"
+      },
+      {
+        "original_id": "dp_g",
+        "title": "Longest Path",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_g"
+      },
+      {
+        "original_id": "dp_h",
+        "title": "Grid 1",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_h"
+      }
+    ]
+  },
+  {
+    "id": "atcoder-dp-i-p",
+    "version": "2026-11-01",
+    "title": "AtCoder DP · 概率、区间与状压 I–P",
+    "platform": "atcoder",
+    "category": "动态规划",
+    "source_kind": "工作室整理",
+    "level": "专项提高",
+    "coverage": "官方26题分段：I–P，本段8题",
+    "source_name": "AtCoder Educational DP Contest（官方课程）",
+    "source_url": "https://atcoder.jp/contests/dp/tasks",
+    "checked_at": "2026-11-01",
+    "prerequisites": "掌握线性与背包DP，了解概率、位运算和树。",
+    "description": "进入概率期望、博弈、区间、状压与树形模型，逐题梳理状态含义。",
+    "references": [
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "dp_i",
+        "title": "Coins",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_i"
+      },
+      {
+        "original_id": "dp_j",
+        "title": "Sushi",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_j"
+      },
+      {
+        "original_id": "dp_k",
+        "title": "Stones",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_k"
+      },
+      {
+        "original_id": "dp_l",
+        "title": "Deque",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_l"
+      },
+      {
+        "original_id": "dp_m",
+        "title": "Candies",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_m"
+      },
+      {
+        "original_id": "dp_n",
+        "title": "Slimes",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_n"
+      },
+      {
+        "original_id": "dp_o",
+        "title": "Matching",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_o"
+      },
+      {
+        "original_id": "dp_p",
+        "title": "Independent Set",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_p"
+      }
+    ]
+  },
+  {
+    "id": "atcoder-dp-q-z",
+    "version": "2026-11-01",
+    "title": "AtCoder DP · 优化与综合 Q–Z",
+    "platform": "atcoder",
+    "category": "动态规划",
+    "source_kind": "工作室整理",
+    "level": "专项提高",
+    "coverage": "官方26题分段：Q–Z，本段10题",
+    "source_name": "AtCoder Educational DP Contest（官方课程）",
+    "source_url": "https://atcoder.jp/contests/dp/tasks",
+    "checked_at": "2026-11-01",
+    "prerequisites": "掌握前两段DP，建议熟悉树状数组、矩阵和转移优化。",
+    "description": "练习数据结构优化、矩阵、数位、换根和更复杂的状态转移。",
+    "references": [
+      {
+        "label": "B站 · 灵茶山艾府专题路线",
+        "url": "https://www.bilibili.com/opus/683670970271006723",
+        "relation": "学习路线参考，不是作者原题单移植"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "dp_q",
+        "title": "Flowers",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_q"
+      },
+      {
+        "original_id": "dp_r",
+        "title": "Walk",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_r"
+      },
+      {
+        "original_id": "dp_s",
+        "title": "Digit Sum",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_s"
+      },
+      {
+        "original_id": "dp_t",
+        "title": "Permutation",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_t"
+      },
+      {
+        "original_id": "dp_u",
+        "title": "Grouping",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_u"
+      },
+      {
+        "original_id": "dp_v",
+        "title": "Subtree",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_v"
+      },
+      {
+        "original_id": "dp_w",
+        "title": "Intervals",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_w"
+      },
+      {
+        "original_id": "dp_x",
+        "title": "Tower",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_x"
+      },
+      {
+        "original_id": "dp_y",
+        "title": "Grid 2",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_y"
+      },
+      {
+        "original_id": "dp_z",
+        "title": "Frog 3",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_z"
+      }
+    ]
+  },
+  {
+    "id": "codeforces-cp31-800-start",
+    "version": "2026-11-01",
+    "title": "Codeforces · CP-31 800 起步",
+    "platform": "codeforces",
+    "category": "综合训练",
+    "source_kind": "社区推荐",
+    "level": "入门综合",
+    "coverage": "800分组前10题，非完整31题",
+    "source_name": "TLE Eliminators · Priyansh Agarwal 的 CP-31",
+    "source_url": "https://www.tle-eliminators.com/cp-sheet",
+    "checked_at": "2026-11-01",
+    "prerequisites": "会写完整程序，掌握循环、数组、字符串；可以开始阅读英文题面。",
+    "description": "保留作者800分组前10题顺序，练习可复用的观察、构造与模拟思路。题号/短题名与CF官方题库API交叉核对。",
+    "references": [
+      {
+        "label": "作者在CF发布的题单介绍",
+        "url": "https://codeforces.com/blog/entry/139079",
+        "relation": "作者来源说明"
+      }
+    ],
+    "problems": [
+      {
+        "original_id": "1903A",
+        "title": "Halloumi Boxes",
+        "url": "https://codeforces.com/problemset/problem/1903/A"
+      },
+      {
+        "original_id": "1901A",
+        "title": "Line Trip",
+        "url": "https://codeforces.com/problemset/problem/1901/A"
+      },
+      {
+        "original_id": "1900A",
+        "title": "Cover in Water",
+        "url": "https://codeforces.com/problemset/problem/1900/A"
+      },
+      {
+        "original_id": "1899A",
+        "title": "Game with Integers",
+        "url": "https://codeforces.com/problemset/problem/1899/A"
+      },
+      {
+        "original_id": "1896A",
+        "title": "Jagged Swaps",
+        "url": "https://codeforces.com/problemset/problem/1896/A"
+      },
+      {
+        "original_id": "1890A",
+        "title": "Doremy's Paint 3",
+        "url": "https://codeforces.com/problemset/problem/1890/A"
+      },
+      {
+        "original_id": "1881A",
+        "title": "Don't Try to Count",
+        "url": "https://codeforces.com/problemset/problem/1881/A"
+      },
+      {
+        "original_id": "1878A",
+        "title": "How Much Does Daytona Cost?",
+        "url": "https://codeforces.com/problemset/problem/1878/A"
+      },
+      {
+        "original_id": "1877A",
+        "title": "Goals of Victory",
+        "url": "https://codeforces.com/problemset/problem/1877/A"
+      },
+      {
+        "original_id": "1873C",
+        "title": "Target Practice",
+        "url": "https://codeforces.com/problemset/problem/1873/C"
+      }
+    ]
+  }
+]

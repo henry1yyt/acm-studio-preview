@@ -159,8 +159,7 @@ async function logout() {
             公告
           </button>
           <span v-if="auth.user" class="account-role"
-            >{{ auth.user.role === "admin" ? "管理员" : "普通成员"
-            }}{{ auth.user.is_development_account ? " · 测试" : "" }}</span
+            >{{ auth.user.role === "admin" ? "管理员" : "普通成员" }}</span
           >
           <DevelopmentAccess
             v-if="auth.user?.is_development_account"

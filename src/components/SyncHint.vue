@@ -38,8 +38,7 @@ onUnmounted(() => {
 </script>
 <template>
   <p class="sync-delay-note muted">
-    刚通过的题目可能尚未出现在 OJ
-    的公开页面或接口中，本站需等平台更新后才能同步到。手动同步每5分钟一次，各入口共用间隔；查看已有记录不受影响。
+    根据站内提交核对训练进度。要查看平台上的最新判定，可打开原题或账号主页。
     <span v-if="wait" class="sync-wait">下次可同步：{{ remaining }}后</span>
   </p>
 </template>

@@ -1002,6 +1002,27 @@ function turn(delta: number) {
   }
 }
 @media (max-width: 600px) {
+  .page-heading:has(> .button) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px 12px;
+  }
+  .page-heading:has(> .button) > div {
+    display: contents;
+  }
+  .page-heading:has(> .button) h1 {
+    grid-area: 1 / 1;
+    margin: 0;
+  }
+  .page-heading > .button {
+    grid-area: 1 / 2;
+  }
+  .page-heading:has(> .button) p:last-child {
+    grid-area: 2 / 1 / auto / -1;
+    max-width: none;
+    margin: 0;
+  }
   .overview-stats {
     gap: 14px 0;
   }

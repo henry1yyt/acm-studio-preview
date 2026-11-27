@@ -14,7 +14,6 @@ const router = useRouter();
         <FormBack @back="router.push('/')" />
         <h1 id="account-title">登录训练空间</h1>
       </div>
-      <p>选择成员或管理员体验身份。所有内容均为示例，刷新页面会重置本次修改。</p>
       <div class="development-login-entry">
         <DevelopmentAccess :inline="true" />
       </div>
@@ -33,5 +32,5 @@ const router = useRouter();
 }
 .account-heading { display: flex; align-items: center; gap: 12px; }
 .account-heading h1 { margin: 0; font-size: clamp(24px, 5vw, 36px); }
-.login-panel p { margin: 12px 0 20px; }
+.development-login-entry { margin-top: 20px; }
 </style>

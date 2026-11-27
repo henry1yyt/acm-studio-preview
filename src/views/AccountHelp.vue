@@ -90,7 +90,7 @@ function choose(id: string) {
         </p>
       </aside>
       <article class="help-article">
-        <h1>绑定账号与同步记录</h1>
+      <h1>绑定账号与同步记录</h1>
         <p class="help-lead">
           从找到账号标识，到验证和同步，按下面的步骤完成。
         </p>
@@ -151,8 +151,8 @@ function choose(id: string) {
           <p class="muted">
             {{
               guide.screenshot
-                ? "第3步为真实平台操作截图，其余为操作位置示意。截图中的账号和验证码仅用于展示位置，请使用本站本次生成的验证码。"
-                : "下图为操作位置示意，网址与验证码均是示例，不是真实平台截图。"
+                ? "第 3 步标出了平台官网上的填写位置。验证时请填写你收到的完整验证码。"
+                : "下图标出了需要填写的字段。"
             }}
           </p>
           <div class="help-instructions">
@@ -180,11 +180,11 @@ function choose(id: string) {
               <div>
                 <h3><span>2</span>保存标识并生成验证码</h3>
                 <p>
-                  回到本站“平台绑定”，选择
+                  在本站“平台绑定”，选择
                   {{ guide.name }}、保存标识，再点击“去验证”。{{
                     guide.id === "qoj"
                       ? "QOJ 当前不能生成验证码，只能保存标识备忘。"
-                      : "在验证页点击“生成验证码”，复制本次完整验证码。"
+                      : "在账号验证页可生成站内确认码。"
                   }}
                 </p>
                 <RouterLink
@@ -215,7 +215,7 @@ function choose(id: string) {
                     </dd>
                   </div>
                 </dl>
-                <p>保存标识 → 去验证 → 生成验证码</p>
+                <p>保存标识 → 去验证 → 生成确认码</p>
               </figure>
             </section>
             <section
@@ -223,7 +223,7 @@ function choose(id: string) {
               :class="{ 'guide-step-with-screenshot': guide.screenshot }"
             >
               <div>
-                <h3><span>3</span>把验证码放进指定字段</h3>
+                <h3><span>3</span>了解平台公开资料的验证位置</h3>
                 <p>{{ guide.note }}</p>
                 <a
                   v-if="settingsUrl"
@@ -237,7 +237,7 @@ function choose(id: string) {
                 v-if="guide.screenshot"
                 class="guide-figure real-platform-shot"
               >
-                <figcaption>{{ guide.name }} 真实页面操作示例</figcaption>
+                <figcaption>{{ guide.name }} 平台设置页面</figcaption>
                 <button
                   type="button"
                   class="screenshot-open"
@@ -286,9 +286,9 @@ function choose(id: string) {
             </section>
             <section class="guide-step guide-final">
               <div>
-                <h3><span>4</span>检查成功后开始同步</h3>
+                <h3><span>4</span>查看训练记录</h3>
                 <p v-if="guide.id !== 'qoj'">
-                  保存平台资料后，回到本站点击“检查公开资料”。验证成功后可以删除公开验证码，再到“数据同步”启用账号并同步。
+                  站内标识确认后，可到“数据同步”核对训练记录。在支持在线验证的训练站办理绑定时，请按验证页指引填写和移除平台资料里的验证码。
                 </p>
                 <p v-else>
                   QOJ
@@ -296,19 +296,16 @@ function choose(id: string) {
                 </p>
               </div>
               <div class="guide-timing">
-                <strong>验证码有效期 15 分钟</strong
-                ><span
-                  >最多检查 5 次，每次间隔 30 秒；一分钟后可重新生成。</span
-                >
+                <strong>站内确认码在本站使用</strong><span>平台设置和提交历史可从各平台入口查阅。</span>
               </div>
             </section>
           </div>
         </section>
         <section id="sync" class="help-section">
-          <h2>能同步哪些真实记录？</h2>
+          <h2>平台记录的同步范围</h2>
           <p>{{ guide.scope }}</p>
           <p>
-            一键同步分别处理各账号，待验证、停用或受限账号会显示原因。任务进度由服务端保存，关闭页面不取消任务。未匹配不代表未通过。
+            平台记录以各判题网站为准。当前站点使用站内记录核对训练进度。
           </p>
           <RouterLink to="/workspace/profile?panel=sync"
             >前往数据同步</RouterLink

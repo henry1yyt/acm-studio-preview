@@ -4,7 +4,7 @@ import { request } from "../api/client";
 import { useAuth } from "../stores/auth";
 import { useNotices } from "../stores/notices";
 import { useMemberHome } from "../stores/memberHome";
-import type { GuestHome } from "../homeContent";
+import { recruitmentGroup, recruitmentPage, studioProfile, type GuestHome } from "../homeContent";
 import { useRoute } from "vue-router";
 import OceanHero from "../components/OceanHero.vue";
 import SeaReturn from "../components/SeaReturn.vue";
@@ -20,6 +20,19 @@ const notices = useNotices();
 const memberHome = useMemberHome();
 const route = useRoute();
 const content = ref<GuestHome | null>(null);
+const about = computed(() => content.value?.about ?? studioProfile.about);
+const contact = computed(() => content.value?.contact ?? studioProfile.contact);
+const recruitmentUrl = import.meta.env.BASE_URL + recruitmentPage;
+const copyStatus = ref("");
+
+async function copyGroup() {
+  try {
+    await navigator.clipboard.writeText(recruitmentGroup);
+    copyStatus.value = "已复制群号";
+  } catch {
+    copyStatus.value = "请选中上方群号手动复制";
+  }
+}
 watch(() => auth.user?.id, () => void memberHome.load(), { immediate: true });
 const busy = ref(false),
   error = ref("");
@@ -381,14 +394,9 @@ onMounted(() => {
       </section>
       <section id="about" class="home-about" aria-label="关于工作室">
         <div>
-          <h2>{{ content?.about?.title || "大连大学 ACM 工作室" }}</h2>
-          <p v-if="content?.about" class="published-copy">
-            {{ content.about.body }}
-          </p>
-          <p v-else-if="content">
-            一起研究算法，一起走向赛场。工作室介绍待管理员发布。
-          </p>
-          <p v-if="busy" role="status">正在读取工作室介绍…</p>
+          <h2>{{ about.title }}</h2>
+          <p class="published-copy">{{ about.body }}</p>
+          <a :href="recruitmentUrl">查看纳新展厅 <span aria-hidden="true">↗</span></a>
           <div v-if="error" role="alert">
             <p>{{ error }}</p>
             <button
@@ -402,16 +410,14 @@ onMounted(() => {
           </div>
         </div>
         <div id="contact">
-          <h2>{{ content?.contact?.title || "联系工作室" }}</h2>
-          <p v-if="content?.contact" class="published-copy">
-            {{ content.contact.body }}
-          </p>
-          <p v-else-if="content">
-            联系方式待管理员确认后发布。欢迎通过上方入口了解纳新宣传。
-          </p>
-          <RouterLink to="/help/accounts"
-            >平台账号绑定帮助 <span aria-hidden="true">↗</span></RouterLink
-          >
+          <h2>{{ contact.title }}</h2>
+          <p class="published-copy">{{ contact.body }}</p>
+          <p class="contact-number">招新 QQ 群 <strong>{{ recruitmentGroup }}</strong></p>
+          <div class="contact-actions">
+            <button class="secondary" type="button" @click="copyGroup">复制群号</button>
+            <a :href="recruitmentUrl + '#join'">查看加群二维码 <span aria-hidden="true">↗</span></a>
+          </div>
+          <p v-if="copyStatus" class="contact-status" role="status">{{ copyStatus }}</p>
         </div>
       </section>
       <SiteFooter />
@@ -524,6 +530,20 @@ onMounted(() => {
 .published-copy {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+.contact-number strong {
+  margin-inline-start: 8px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.contact-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+.home-about .contact-status {
+  margin-top: 12px;
 }
 @media (max-width: 700px) {
   .home-about {

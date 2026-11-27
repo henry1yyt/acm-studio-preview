@@ -863,7 +863,7 @@ onUnmounted(() => {
                   {{
                     imported.progress.status === "cached"
                       ? `本站已同步快照匹配 ${imported.progress.matched_member_count} 人通过`
-                      : "暂无可核对的真实过题快照"
+                      : "暂无可核对的过题记录"
                   }}；不触发成员同步。保存后可在下方查看该题的完整名单。
                 </p>
                 <p v-if="imported.truncated" class="muted">
@@ -1003,7 +1003,7 @@ onUnmounted(() => {
               <details class="editor-code-help solution-format-note">
                 <summary>格式帮助与预览说明</summary>
                 <p class="muted">
-                  选中代码后插入代码框，可高亮、复制及切换明暗配色；普通段落原样显示。思路模板插入光标所在位置，不清空已有文字。实时预览仅自己可见，成员预览读取已保存内容。
+                  支持 Markdown 标题、列表和数学公式。选中代码后插入代码框，可高亮、复制及切换明暗配色。思路模板插入到光标处。实时预览读取当前编辑内容，成员预览读取已保存的题解。
                 </p>
               </details>
               <div
@@ -1047,6 +1047,7 @@ onUnmounted(() => {
                   <SolutionContent
                     v-else-if="renderPreview"
                     :text="form.solution"
+                    rich
                   />
                   <pre v-else class="solution-raw-preview">{{
                     form.solution

@@ -109,8 +109,8 @@ async function save(s: SyncSchedule) {
       row.account_id === saved.account_id ? saved : row,
     );
     message.value = saved.enabled
-      ? "每日计划已保存，关闭页面后仍会调度。"
-      : "每日计划已关闭，已排队任务不受影响。";
+      ? "每日计划已保存，可查看下次安排时间。"
+      : "每日计划已关闭。";
   } catch (e) {
     if (!disposed) error.value = (e as Error).message;
   } finally {
@@ -120,12 +120,9 @@ async function save(s: SyncSchedule) {
 </script>
 <template>
   <section class="panel daily-panel">
-    <h2>每日自动同步</h2>
+    <h2>每日同步计划</h2>
     <p class="muted">
-      Codeforces、AtCoder、洛谷和牛客均可按账号开启，默认关闭。每日按北京时间排队，首次从下一个计划时刻开始。需要立即同步时，可使用上方按钮。
-    </p>
-    <p class="muted">
-      洛谷同步公开过题列表，牛客同步 ACM 练习提交。账号绑定或启用状态变化后，请重新确认计划。关闭计划会保留已排队任务。
+      按账号设置北京时间，查看最近一次计划结果和下次安排。现在要核对记录，请使用上方按钮。
     </p>
     <p v-if="!schedules.length" class="muted">
       尚无账号计划，请先绑定平台账号。

@@ -47,7 +47,7 @@ async function poll() {
     if (!document.hidden) await refresh();
   } catch {
     if (!disposed)
-      error.value = "进度暂时无法读取，服务端任务仍会保留，请刷新重试。";
+      error.value = "暂时无法读取本次操作的进度，请重试。";
   } finally {
     if (!disposed) timer = setTimeout(poll, 3000);
   }
@@ -64,7 +64,7 @@ async function action(fn: () => Promise<unknown>) {
   message.value = "";
   try {
     await fn();
-    message.value = "操作已保存，可离开此页。任务进度由服务端保存。";
+    message.value = "站内记录已更新。";
     await refresh();
   } catch (e) {
     error.value = (e as Error).message;
@@ -109,7 +109,6 @@ function enable(a: PlatformAccount, event: Event) {
     </div>
     <div class="sync-intro">
       <SyncHint />
-      <p>以已验证的示例账号演示同步结果。本页不会联系判题平台。</p>
       <RouterLink
         to="/help/accounts#sync"
         target="_blank"
@@ -200,33 +199,8 @@ function enable(a: PlatformAccount, event: Event) {
               <p v-if="!a.sync_supported" class="muted">
                 {{ a.sync_reason }}。可在个人题库手动记录。
               </p>
-              <p v-else-if="a.platform === 'luogu'" class="muted">
-                洛谷主站公开练习快照（非正式开放
-                API）。只有已通过题目，没有提交时间；不计入每日新增 AC
-                或排行榜；可核对题库、题单与计划通过状态。隐私设置或读取失败会保留旧快照。
-              </p>
-              <p v-else-if="a.platform === 'nowcoder'" class="muted">
-                牛客竞赛站“TA的练习”公开提交（非正式开放 API），包含运行
-                ID、判定与北京时间，不含社区面试题或独立比赛提交。{{
-                  a.history_complete
-                    ? "已完成一次历史扫描。"
-                    : `下一页：第 ${a.next_from} 页，任务会自动续传。`
-                }}
-              </p>
-              <p v-else-if="a.platform === 'atcoder'" class="muted">
-                来源为 AtCoder Problems 第三方公开 API，非 AtCoder
-                官方，可能延迟或缺失。题名暂用题目 ID。{{
-                  a.history_complete
-                    ? "已完成一次历史扫描。"
-                    : `时间游标：${a.atcoder_from_second}，续传时重读边界秒并去重。`
-                }}
-              </p>
               <p v-else class="muted">
-                Codeforces 官方公开提交 API。{{
-                  a.history_complete
-                    ? "已完成一次历史扫描，较早重判可重新扫描。"
-                    : `历史尚未完整，下一页从第 ${a.next_from} 条开始。`
-                }}
+                本页核对 {{ ojName(a.platform) }} 在题库中已有的训练记录，具体提交可在训练概览查看。
               </p>
               <div class="source-actions">
                 <RouterLink

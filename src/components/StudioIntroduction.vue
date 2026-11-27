@@ -1,6 +1,8 @@
 <script setup lang="ts">
+import { recruitmentPage } from "../homeContent";
+
 defineProps<{ inWorkspace?: boolean }>();
-const recruitmentUrl = import.meta.env.BASE_URL + "intro/index.html";
+const recruitmentUrl = import.meta.env.BASE_URL + recruitmentPage;
 </script>
 
 <template>

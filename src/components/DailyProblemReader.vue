@@ -92,6 +92,7 @@ function stamp(value: number) {
         <SolutionContent
           v-if="row.solution_state === 'available'"
           :text="row.solution || ''"
+          rich
           aria-label="已公布题解"
         />
         <div

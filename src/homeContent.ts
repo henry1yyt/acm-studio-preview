@@ -11,6 +11,19 @@ export type HomeSection = SharedSection | GuestSection | MemberSection;
 export type GuestHome = Record<SharedSection | GuestSection, HomeCopy | null>;
 export type MemberHome = Record<MemberSection, HomeCopy | null>;
 
+export const recruitmentPage = "intro/index.html";
+export const recruitmentGroup = "938784200";
+export const studioProfile = {
+  about: {
+    title: "大连大学 ACM 程序设计工作室",
+    body: "工作室成立于 2008 年，是大连大学同学学习程序设计、算法与数据结构、参与竞赛的交流空间。\n\n零基础可以从 C++、调试和基础题开始。有一定基础后，可以参加专题训练、组队模拟赛和赛后复盘，逐步为校赛、ICPC、CCPC、蓝桥杯和团体程序设计天梯赛做准备。\n\n训练站可以查看每日一题、安排个人训练并整理题解。招新流程、学习路线和历届竞赛成果可在纳新展厅查看。",
+  },
+  contact: {
+    title: "联系工作室",
+    body: "招新报名、备赛交流和工作室活动咨询，请通过招新 QQ 群联系。进群后可查看当期招新通知、报名方式和选拔安排。",
+  },
+};
+
 export const homeGroups = [
   { id: "shared", label: "共享栏目", description: "登录前后共用，未登录访客也能看到。" },
   { id: "guest", label: "未登录首页", description: "仅在未登录状态的网页首页展示。" },

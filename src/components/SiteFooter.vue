@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import { recruitmentGroup, recruitmentPage } from "../homeContent";
+
+const recruitmentUrl = import.meta.env.BASE_URL + recruitmentPage + "#join";
 const year = new Intl.DateTimeFormat("en", {
   year: "numeric",
   timeZone: "Asia/Shanghai",
@@ -8,7 +11,8 @@ const year = new Intl.DateTimeFormat("en", {
   <footer class="site-footer">
     <p class="footer-brand">
       <span>© {{ year }} DLU ACM Studio 版权所有</span>
-      <span>静态演示 · 示例数据</span>
+      <span>星途学习站</span>
+      <a :href="recruitmentUrl">招新 QQ 群 {{ recruitmentGroup }}</a>
     </p>
   </footer>
 </template>
@@ -40,5 +44,9 @@ const year = new Intl.DateTimeFormat("en", {
 }
 .footer-brand > span {
   display: inline;
+}
+.footer-brand a {
+  color: inherit;
+  text-underline-offset: 3px;
 }
 </style>

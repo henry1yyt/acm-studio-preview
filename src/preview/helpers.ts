@@ -11,9 +11,10 @@ export function ok<T>(data: T, meta?: unknown): PreviewResult {
 export function page<T>(rows: T[], query: URLSearchParams, size = 20) {
   const limit = Math.max(1, Number(query.get("size")) || size);
   const current = Math.max(1, Number(query.get("page")) || 1);
-  return ok(rows.slice((current - 1) * limit, current * limit), {
-    page: current, size: limit, total: rows.length,
-  });
+  return {
+    ...ok(rows.slice((current - 1) * limit, current * limit)),
+    meta: { page: current, size: limit, total: rows.length },
+  };
 }
 
 export function search(query: URLSearchParams, ...fields: string[]) {
@@ -25,7 +26,7 @@ export const nextId = (rows: { id: number }[]) => Math.max(0, ...rows.map((row) 
 
 export function find<T extends { id: number }>(rows: T[], id: string | number | undefined): T {
   const item = rows.find((row) => row.id === Number(id));
-  if (!item) throw new ApiError("没有这条示例记录。", 404);
+  if (!item) throw new ApiError("找不到这条记录。", 404);
   return item;
 }
 
@@ -33,6 +34,6 @@ export function change<T extends { version: number; updated_at: number }>(row: T
   return Object.assign(row, fields, { version: row.version + 1, updated_at: now() });
 }
 
-export function unavailable(message = "静态演示暂不支持此操作。"): never {
+export function unavailable(message = "当前站点暂不支持此操作。"): never {
   throw new ApiError(message, 501);
 }

@@ -132,14 +132,6 @@ function duration(seconds: number) {
       .join(" ") || "不足1分钟"
   );
 }
-function link(row: Contest) {
-  return row.source_site === "codeforces"
-    ? "https://codeforces.com/" +
-        (row.starts_at > now.value ? "contests" : "contest") +
-        "/" +
-        encodeURIComponent(row.source_id)
-    : row.url;
-}
 </script>
 <template>
   <section class="competition-calendar" aria-label="比赛日历" :aria-busy="busy">
@@ -168,16 +160,16 @@ function link(row: Contest) {
         </button>
       </div>
       <button class="text-button" :disabled="busy" @click="load">
-        {{ busy ? "读取中…" : "刷新赛程" }}
+        {{ busy ? "读取中…" : "刷新安排" }}
       </button>
     </div>
     <p v-if="error" class="error" role="alert">
       {{ error }} <button class="text-button" @click="load">重试</button>
     </p>
-    <p v-if="busy" role="status" class="calendar-state">正在读取公开赛程…</p>
+    <p v-if="busy" role="status" class="calendar-state">正在读取训练安排…</p>
     <template v-else-if="schedule">
       <div v-if="failures.length" class="source-warning" role="status">
-        <p>部分平台暂时无法读取；下方仅展示成功读取的赛事。</p>
+        <p>部分平台的训练安排暂时无法读取。</p>
         <p v-for="source in failures" :key="source.key">
           <strong>{{ source.name }}</strong
           >：{{ source.message }}
@@ -211,8 +203,8 @@ function link(row: Contest) {
           <table class="contest-table">
             <thead>
               <tr>
-                <th>比赛网站</th>
-                <th>比赛名字</th>
+                <th>训练平台</th>
+                <th>训练项目</th>
                 <th>开始时间 — 结束时间</th>
                 <th>持续时间</th>
                 <th><span class="sr-only">跳转链接</span></th>
@@ -223,12 +215,12 @@ function link(row: Contest) {
                 v-for="row in group.rows"
                 :key="row.source_site + '-' + row.source_id"
               >
-                <td data-label="比赛网站">
+                <td data-label="训练平台">
                   <span class="platform-name">{{
                     platforms.find((item) => item.key === row.source_site)?.name
                   }}</span>
                 </td>
-                <td data-label="比赛名字" class="contest-title">
+                <td data-label="训练项目" class="contest-title">
                   <strong>{{ row.title }}</strong
                   ><span
                     v-if="
@@ -254,11 +246,11 @@ function link(row: Contest) {
                 </td>
                 <td>
                   <a
-                    :href="link(row)"
+                    :href="row.url"
                     target="_blank"
                     rel="noopener noreferrer"
-                    :aria-label="'前往比赛：' + row.title"
-                    >前往比赛
+                    :aria-label="'查看平台赛程：' + row.organizer"
+                    >平台赛程
                     <svg
                       viewBox="0 0 16 16"
                       width="14"
@@ -276,8 +268,8 @@ function link(row: Contest) {
                 <td colspan="5" class="empty-state">
                   {{
                     failures.length
-                      ? "已读取的赛程中暂无此阶段比赛；不可用平台请查看官网。"
-                      : "当前筛选下暂无此阶段比赛。"
+                      ? "暂无此阶段训练，平台赛程请查看官网。"
+                      : "当前筛选下暂无此阶段训练。"
                   }}
                 </td>
               </tr>
@@ -287,11 +279,7 @@ function link(row: Contest) {
       </section>
       <footer class="calendar-footnote">
         <p>
-          读取于 {{ time(schedule.fetched_at) }} · 最多缓存 5 分钟 · 未来 180 天
-          / 最近 30 天
-        </p>
-        <p>
-          各平台官网当前公开列表，可能不含全部比赛；赛程调整请以官网为准。结构与部分实现改编自
+          上方为站内训练安排，时间统一为北京时间。公开比赛的报名与赛程请查看平台官网。结构与部分实现改编自
           <a
             href="https://github.com/NullResot/AlgoWiki"
             target="_blank"

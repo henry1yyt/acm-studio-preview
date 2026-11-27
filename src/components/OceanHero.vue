@@ -8,7 +8,7 @@ import { useAuth } from "../stores/auth";
 import { useRouter } from "vue-router";
 import { DevelopmentAccess } from "../development";
 import { mountOcean } from "../scene/ocean.js";
-import type { HomeCopy } from "../homeContent";
+import { recruitmentPage, type HomeCopy } from "../homeContent";
 
 const props = withDefaults(
   defineProps<{ active?: boolean; accountPage?: boolean; copy?: HomeCopy | null; hint?: HomeCopy | null }>(),
@@ -21,6 +21,7 @@ const emit = defineEmits<{ enter: []; returnHome: [] }>();
 const heading = computed(() => props.copy?.title.split("\n") ?? ["把思考，", "写向远方。"]);
 const headingWidth = computed(() => Math.max(1, ...heading.value.map((line) => [...line].length)) * 1.04);
 const intro = "在星途学习站，与热爱算法的人同行。\n从每日一题到团队赛场，留下每一次思考与成长。";
+const recruitmentUrl = import.meta.env.BASE_URL + recruitmentPage + "#join";
 const auth = useAuth(),
   router = useRouter();
 const notices = useNotices();
@@ -439,7 +440,7 @@ function enter() {
           <DevelopmentAccess @return-home="emit('returnHome')" />
         </div>
         <div class="ocean-login-help">
-          <span>静态演示 · 示例数据</span>
+          <a :href="recruitmentUrl">招新咨询 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
@@ -671,16 +672,6 @@ function enter() {
 .ocean-text-link:hover {
   text-decoration: underline;
 }
-.ocean-login-help :deep(.secondary) {
-  background: transparent;
-  border: 0;
-  color: #fff1d5;
-  padding: 0;
-  min-height: 44px;
-  font-size: 12px;
-  text-decoration: underline;
-  text-underline-offset: 5px;
-}
 .ocean-actions {
   display: flex;
   align-items: center;
@@ -754,13 +745,15 @@ function enter() {
   color: #102c42;
 }
 @media (max-width: 900px) {
+  .ocean-hero {
+    --ocean-gutter: clamp(18px, 6vw, 24px);
+  }
   .ocean-account {
     min-height: 0;
     padding: 24px 24px 64px;
   }
   .ocean-header {
     height: 76px;
-    margin: 0 24px;
   }
   .ocean-wordmark span {
     font-size: 19px;
@@ -771,7 +764,6 @@ function enter() {
     padding-inline: 20px;
   }
   .ocean-header {
-    margin-inline: var(--ocean-gutter);
     gap: 4px;
   }
   .ocean-wordmark {
@@ -850,7 +842,7 @@ function enter() {
     height: 64px;
   }
   .ocean-copy {
-    padding-block: 10px;
+    padding-block: 10px 6px;
   }
   .ocean-copy h1 {
     --heading-size: clamp(30px, 9.1svh, 48px);
@@ -865,6 +857,9 @@ function enter() {
   }
   .ocean-welcome p {
     margin-bottom: 8px;
+  }
+  .ocean-bottom {
+    padding-block-end: max(6px, env(safe-area-inset-bottom));
   }
 }
 @media (prefers-reduced-motion: reduce) {

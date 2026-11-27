@@ -28,7 +28,7 @@ const groups = [
     id: "plans",
     label: "训练安排",
     panels: ["plans", "recovery"],
-    hint: "从示例题库选一道题，安排目标日期并查看练习状态。",
+    hint: "从题库选一道题，安排目标日期并查看练习状态。",
   },
   {
     id: "presets",

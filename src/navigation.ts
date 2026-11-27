@@ -29,7 +29,7 @@ export const workspaceGroups = [
         id: "calendar",
         label: "比赛日历",
         description:
-          "查看 Codeforces、AtCoder、牛客与洛谷公开赛程，统一北京时间。",
+          "查看训练安排和个人日程，直达各平台的官方赛程。",
         icon: "M3 4h14v13H3zM6 2v4M14 2v4M3 8h14M6 11h2M11 11h3M6 14h2",
       },
     ],

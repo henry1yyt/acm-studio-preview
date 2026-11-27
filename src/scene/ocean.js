@@ -198,8 +198,8 @@ export function mountOcean(root) {
   let scrollTarget = 0,
     scrollValue = 0;
   const scrollTrack = root.closest(".home-voyage") || root;
+  const accountPage = root.classList.contains("account-hero");
   const visual = root.querySelector(".visual"),
-    copy = root.querySelector(".ocean-copy"),
     moon = root.querySelector(".moon");
   const lightStyle = getComputedStyle(hero);
   const lightAnchor = (name) => ({
@@ -235,12 +235,8 @@ export function mountOcean(root) {
   );
   readScroll();
   function updateSunFromScroll() {
-    if (prefersReduced || !copy) {
+    if (prefersReduced || accountPage) {
       visual.style.transform = "none";
-      if (copy) {
-        copy.style.transform = "";
-        copy.style.opacity = "";
-      }
       hero.dataset.sunScroll = "0";
       previousScrollPaint = -1;
       return;
@@ -265,16 +261,8 @@ export function mountOcean(root) {
     if (Math.abs(p - previousScrollPaint) < 0.0001) return;
     previousScrollPaint = p;
     hero.dataset.sunScroll = p.toFixed(3);
-    // Different travel distances create depth without moving layout or Vue state.
+    // The background may drift. The screen transition owns any movement of the copy.
     visual.style.transform = `translate3d(0,${(p * 24).toFixed(2)}px,0) scale(${(1.04 + p * 0.025).toFixed(4)})`;
-    const copyAnchor =
-      screenW <= 600
-        ? ""
-        : screenW <= 900
-          ? "translateY(-34%) "
-          : "translateY(-46%) ";
-    copy.style.transform = `${copyAnchor}translate3d(0,${(-p * (screenW <= 600 ? 28 : 65)).toFixed(2)}px,0)`;
-    copy.style.opacity = (1 - p * 0.22).toFixed(3);
     // The soft outskirts bloom first; smaller near-sun rays arrive later in the movement.
     const bloom = 1.04 + 0.96 * p;
     const brightness = 1.06 + 0.22 * Math.sin(p * Math.PI) - 0.05 * p;
@@ -2413,7 +2401,7 @@ export function mountOcean(root) {
   observer.observe(root);
   // Account forms change height as registration/recovery states are selected.
   // Their canvas must track that layout without a global resize event.
-  const accountResize = !copy
+  const accountResize = accountPage
     ? new ResizeObserver(() => {
         const rect = hero.getBoundingClientRect();
         if (rect.width === screenW && rect.height === screenH) return;

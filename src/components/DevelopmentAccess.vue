@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { nextTick, ref } from "vue";
+import { ref } from "vue";
 import { useRouter } from "vue-router";
 import { request, type User } from "../api/client";
 import { useAuth } from "../stores/auth";
@@ -25,9 +25,9 @@ async function enter(role: "member" | "admin") {
     const { data } = await request<{ user: User }>("/development/login", "POST", { role });
     close();
     auth.acceptSession(data.user);
-    await nextTick();
-    if (router.currentRoute.value.path === "/workspace/overview") emit("returnHome");
-    else await router.push("/workspace/overview");
+    const alreadyOnStudioHome = router.currentRoute.value.path === "/";
+    if (router.currentRoute.value.fullPath !== "/") await router.replace("/");
+    if (alreadyOnStudioHome) emit("returnHome");
   } catch (failure) {
     error.value = (failure as Error).message;
   } finally {
@@ -38,24 +38,23 @@ async function enter(role: "member" | "admin") {
 
 <template>
   <div v-if="inline" class="preview-actions">
-    <button class="button" type="button" :disabled="busy" @click="enter('member')">体验成员</button>
-    <button class="secondary" type="button" :disabled="busy" @click="enter('admin')">体验管理员</button>
+    <button class="button" type="button" :disabled="busy" @click="enter('member')">成员入口</button>
+    <button class="secondary" type="button" :disabled="busy" @click="enter('admin')">管理员入口</button>
     <p v-if="error" role="alert">{{ error }}</p>
   </div>
   <template v-else>
     <button ref="trigger" type="button" :class="compact ? 'text-button' : 'secondary'" @click="dialog?.showModal()">
-      {{ compact ? "切换体验身份" : "进入演示" }}
+      {{ compact ? "切换身份" : "快速进入" }}
     </button>
     <Teleport to="body">
-      <dialog ref="dialog" class="preview-dialog" aria-label="选择体验身份" @cancel.prevent="close">
+      <dialog ref="dialog" class="preview-dialog" aria-label="选择进入身份" @cancel.prevent="close">
         <div class="preview-heading">
-          <h2>选择体验身份</h2>
-          <DialogClose label="关闭体验身份选择" :disabled="busy" @close="close" />
+          <h2>选择进入身份</h2>
+          <DialogClose label="关闭身份选择" :disabled="busy" @close="close" />
         </div>
-        <p>内容均为示例。刷新页面后会恢复示例数据。</p>
         <div class="preview-actions">
-          <button class="button" type="button" :disabled="busy" @click="enter('member')">体验成员</button>
-          <button class="secondary" type="button" :disabled="busy" @click="enter('admin')">体验管理员</button>
+          <button class="button" type="button" :disabled="busy" @click="enter('member')">成员入口</button>
+          <button class="secondary" type="button" :disabled="busy" @click="enter('admin')">管理员入口</button>
         </div>
         <p v-if="error" role="alert">{{ error }}</p>
       </dialog>
@@ -73,7 +72,24 @@ async function enter(role: "member" | "admin") {
   color: var(--ink);
 }
 .preview-dialog::backdrop { background: #102b3c88; }
-.preview-heading, .preview-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.preview-heading { justify-content: space-between; }
+.preview-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+.preview-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.preview-actions > button {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  line-height: 1.35;
+}
+.preview-actions > [role="alert"] { grid-column: 1 / -1; }
+@media (max-width: 360px) {
+  .preview-actions { grid-template-columns: minmax(0, 1fr); }
+}
 .preview-heading h2 { margin: 0; }
 </style>
